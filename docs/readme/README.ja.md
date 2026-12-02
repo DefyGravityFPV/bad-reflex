@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
+<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,7 +8,7 @@
 
 # Bad Reflex
 
-**[EdgeTX 用の最新版 ZIP をダウンロード](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+**[EdgeTX 用の最新版 ZIP をダウンロード](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[ほかのゲーム](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [EdgeTX にインストール](#install) · [ストーリー](#story) · [ボス戦](#fights) · [送信機の操作](#controls) · [アーケード筐体への組み込み](#arcade)
 
@@ -117,4 +117,4 @@ Bad Reflex は Cabinet API v1 対応のホストアプリケーションで動�
 
 [はじめてのゲーム改造を試す](../../CONTRIBUTING.md#one-small-change) · [開発参加ガイドを読む](../../CONTRIBUTING.md)
 
-Bad Reflex 制作 **DefyGravityFPV / Variable Gravity**。[Free Distribution License 1.0（無償配布ライセンス）](../../LICENSE) · [クレジット](../../NOTICE.md) · [ほかのゲーム](https://github.com/DefyGravityFPV/game-portfolio)
+Bad Reflex 制作 **DefyGravityFPV / Variable Gravity**。[Free Distribution License 1.0（無償配布ライセンス）](../../LICENSE) · [クレジット](../../NOTICE.md)

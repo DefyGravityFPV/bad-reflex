@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
+<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,7 +8,7 @@
 
 # Bad Reflex
 
-**[下載最新版 EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+**[下載最新版 EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[更多遊戲](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [在 EdgeTX 上安裝](#install) · [劇情](#story) · [頭目戰](#fights) · [遙控器操作](#controls) · [街機整合](#arcade)
 
@@ -117,4 +117,4 @@ Bad Reflex 可在相容 Cabinet API v1 的主程式中執行。匯出內容包�
 
 [嘗試第一個可玩的改動](../../CONTRIBUTING.md#one-small-change) · [閱讀貢獻指南](../../CONTRIBUTING.md)
 
-Bad Reflex 由 **DefyGravityFPV / Variable Gravity** 製作。[Free Distribution License 1.0（免費散布授權條款）](../../LICENSE) · [製作名單](../../NOTICE.md) · [更多遊戲](https://github.com/DefyGravityFPV/game-portfolio)
+Bad Reflex 由 **DefyGravityFPV / Variable Gravity** 製作。[Free Distribution License 1.0（免費散布授權條款）](../../LICENSE) · [製作名單](../../NOTICE.md)

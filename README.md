@@ -6,7 +6,7 @@
 
 # Bad Reflex
 
-**[Download the latest EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+**[Download the latest EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[More games](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Install on EdgeTX](#install) · [Story](#story) · [Boss fights](#fights) · [Radio controls](#controls) · [Arcade Cabinet Integration](#arcade)
 
@@ -115,4 +115,4 @@ Give the Black Glass Heron a clearer warning before its first wave. Play through
 
 [Try your first playable extension](CONTRIBUTING.md#one-small-change) · [Read the contributor guide](CONTRIBUTING.md)
 
-Bad Reflex by **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](LICENSE) · [Credits](NOTICE.md) · [More games](https://github.com/DefyGravityFPV/game-portfolio)
+Bad Reflex by **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](LICENSE) · [Credits](NOTICE.md)

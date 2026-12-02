@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
+<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <strong>Français</strong> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,7 +8,7 @@
 
 # Bad Reflex
 
-**[Télécharger le dernier ZIP pour EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+**[Télécharger le dernier ZIP pour EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Plus de jeux](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Installer sur EdgeTX](#install) · [Histoire](#story) · [Combats de boss](#fights) · [Commandes de la radio](#controls) · [Intégration en borne d’arcade](#arcade)
 
@@ -117,4 +117,4 @@ Donnez au Héron de verre noir un signal plus clair avant sa première vague. Jo
 
 [Essayez votre premier ajout jouable](../../CONTRIBUTING.md#one-small-change) · [Lisez le guide de contribution](../../CONTRIBUTING.md)
 
-Bad Reflex, par **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Crédits](../../NOTICE.md) · [Plus de jeux](https://github.com/DefyGravityFPV/game-portfolio)
+Bad Reflex, par **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Crédits](../../NOTICE.md)

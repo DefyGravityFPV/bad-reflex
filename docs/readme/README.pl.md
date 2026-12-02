@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
+<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <strong>Polski</strong>
@@ -8,7 +8,7 @@
 
 # Bad Reflex
 
-**[Pobierz najnowsze archiwum ZIP dla EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+**[Pobierz najnowsze archiwum ZIP dla EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Więcej gier](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Zainstaluj na EdgeTX](#install) · [Fabuła](#story) · [Walki z bossami](#fights) · [Sterowanie z aparatury](#controls) · [Integracja z automatem](#arcade)
 
@@ -117,4 +117,4 @@ Dodaj Czapli z czarnego szkła wyraźniejsze ostrzeżenie przed pierwszą falą.
 
 [Wypróbuj pierwszą grywalną zmianę](../../CONTRIBUTING.md#one-small-change) · [Przeczytaj poradnik dla współtwórców](../../CONTRIBUTING.md)
 
-Autorzy Bad Reflex to **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Twórcy](../../NOTICE.md) · [Więcej gier](https://github.com/DefyGravityFPV/game-portfolio)
+Autorzy Bad Reflex to **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Twórcy](../../NOTICE.md)

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
+<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <strong>Español</strong> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,7 +8,7 @@
 
 # Bad Reflex
 
-**[Descargar el ZIP más reciente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+**[Descargar el ZIP más reciente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Más juegos](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Instalar en EdgeTX](#install) · [Historia](#story) · [Combates contra jefes](#fights) · [Controles de la emisora](#controls) · [Integración con recreativas](#arcade)
 
@@ -117,4 +117,4 @@ Dale a la Garza de Cristal Negro un aviso más claro antes de su primera oleada.
 
 [Prueba tu primera ampliación jugable](../../CONTRIBUTING.md#one-small-change) · [Consulta la guía para contribuir](../../CONTRIBUTING.md)
 
-Bad Reflex, de **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Créditos](../../NOTICE.md) · [Más juegos](https://github.com/DefyGravityFPV/game-portfolio)
+Bad Reflex, de **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Créditos](../../NOTICE.md)

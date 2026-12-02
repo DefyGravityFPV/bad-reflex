@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
+<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,7 +8,7 @@
 
 # Bad Reflex
 
-**[EdgeTX용 최신 ZIP 다운로드](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+**[EdgeTX용 최신 ZIP 다운로드](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[다른 게임 보기](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [EdgeTX에 설치하기](#install) · [이야기](#story) · [보스전](#fights) · [조종기 조작](#controls) · [아케이드 캐비닛 통합](#arcade)
 
@@ -117,4 +117,4 @@ Bad Reflex는 Cabinet API v1을 지원하는 호스트 애플리케이션에서 
 
 [플레이할 수 있는 첫 변경 만들기](../../CONTRIBUTING.md#one-small-change) · [기여 안내 읽기](../../CONTRIBUTING.md)
 
-Bad Reflex 제작 **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [크레디트](../../NOTICE.md) · [다른 게임 보기](https://github.com/DefyGravityFPV/game-portfolio)
+Bad Reflex 제작 **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [크레디트](../../NOTICE.md)

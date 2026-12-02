@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
+<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <strong>Deutsch</strong> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,7 +8,7 @@
 
 # Bad Reflex
 
-**[Neueste EdgeTX-ZIP herunterladen](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+**[Neueste EdgeTX-ZIP herunterladen](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Weitere Spiele](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Auf EdgeTX installieren](#install) · [Geschichte](#story) · [Bosskämpfe](#fights) · [Steuerung](#controls) · [Arcade-Integration](#arcade)
 
@@ -117,4 +117,4 @@ Gib dem Reiher aus Schwarzglas vor seiner ersten Angriffswelle ein deutlicheres 
 
 [Probiere deine erste spielbare Erweiterung aus](../../CONTRIBUTING.md#one-small-change) · [Lies den Leitfaden für Mitwirkende](../../CONTRIBUTING.md)
 
-Bad Reflex von **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Mitwirkende und Hinweise](../../NOTICE.md) · [Weitere Spiele](https://github.com/DefyGravityFPV/game-portfolio)
+Bad Reflex von **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Mitwirkende und Hinweise](../../NOTICE.md)
