@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 Langues · <strong>Français</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">Un étrange jeu de boss pour les radios EdgeTX à écran couleur.</p>
 
-**[Télécharger le dernier ZIP pour EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Plus de jeux](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">Télécharger le dernier ZIP pour EdgeTX</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">Plus de jeux</a></strong></p>
 
-[Installer sur EdgeTX](#install) · [Histoire](#story) · [Combats de boss](#fights) · [Commandes de la radio](#controls) · [Intégration en borne d’arcade](#arcade)
+<p align="center"><a href="#install">Installer sur EdgeTX</a> · <a href="#story">Histoire</a> · <a href="#fights">Combats de boss</a> · <a href="#controls">Commandes de la radio</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@ Entraînez-vous dans **Chapitres 2 et 3 → Commandes de signal**. Face à la Gu
 - **Le Gardien silencieux signale un problème de RF.** Appuyez sur **RTN**, désactivez les deux modules RF dans les **réglages du modèle**, puis relancez Bad Reflex.
 
 ![Le Gardien bloque le jeu quand External RF est activé et indique les deux réglages à passer sur Off](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## Intégration en borne d’arcade
-
-Bad Reflex fonctionne dans une application hôte compatible avec Cabinet API v1. L’export contient le chapitre 1 et un segment séparé pour les chapitres 2 et 3. [Guide d’export et d’intégration](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

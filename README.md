@@ -13,9 +13,9 @@
 
 <p align="center">A strange little boss game for color-screen EdgeTX radios.</p>
 
-**[Download the latest EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[More games](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">Download the latest EdgeTX ZIP</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">More games</a></strong></p>
 
-[Install on EdgeTX](#install) · [Story](#story) · [Boss fights](#fights) · [Radio controls](#controls) · [Arcade Cabinet Integration](#arcade)
+<p align="center"><a href="#install">Install on EdgeTX</a> · <a href="#story">Story</a> · <a href="#fights">Boss fights</a> · <a href="#controls">Radio controls</a></p>
 
 <a name="install"></a>
 
@@ -105,12 +105,6 @@ Practice in **Chapters 2 + 3 → Signal Controls**. In the Bellmouth, flip when 
 - **The Quiet Warden reports an RF problem.** Press **RTN**, turn both RF modules off in **Model Setup**, then reopen Bad Reflex.
 
 ![The Quiet Warden blocks play while External RF is on and shows both settings that must be Off](docs/media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## Arcade Cabinet Integration
-
-Bad Reflex runs inside a compatible Cabinet API v1 host. The export provides Chapter 1 and a separate segment for Chapters 2 and 3. [Export and integration guide](CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

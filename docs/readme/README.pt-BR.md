@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 Idiomas · <strong>Português (Brasil)</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">Um jogo curto e estranho de batalhas contra chefes, feito para rádios EdgeTX com tela colorida.</p>
 
-**[Baixar o ZIP mais recente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Mais jogos](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">Baixar o ZIP mais recente para EdgeTX</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">Mais jogos</a></strong></p>
 
-[Instalar no EdgeTX](#install) · [História](#story) · [Lutas contra chefes](#fights) · [Comandos do rádio](#controls) · [Integração com fliperama](#arcade)
+<p align="center"><a href="#install">Instalar no EdgeTX</a> · <a href="#story">História</a> · <a href="#fights">Lutas contra chefes</a> · <a href="#controls">Comandos do rádio</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@ Pratique em **Capítulos 2 e 3 → Comandos de sinal**. Na Boca do Sino, acione 
 - **O Guardião Silencioso indica um problema de RF.** Pressione **RTN**, desligue os dois módulos de RF em **Configurar modelo** e abra Bad Reflex de novo.
 
 ![O Guardião Silencioso bloqueia o jogo quando a RF externa está ligada e mostra as duas opções que precisam estar desligadas](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## Integração com fliperama
-
-Bad Reflex funciona em um aplicativo anfitrião compatível com Cabinet API v1. A exportação contém o capítulo 1 e um segmento separado para os capítulos 2 e 3. [Guia de exportação e integração](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

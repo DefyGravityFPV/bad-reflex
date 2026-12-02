@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 Języki · <strong>Polski</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">Osobliwa gra o starciach z bossami na aparatury EdgeTX z kolorowym ekranem.</p>
 
-**[Pobierz najnowsze archiwum ZIP dla EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Więcej gier](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">Pobierz najnowsze archiwum ZIP dla EdgeTX</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">Więcej gier</a></strong></p>
 
-[Zainstaluj na EdgeTX](#install) · [Fabuła](#story) · [Walki z bossami](#fights) · [Sterowanie z aparatury](#controls) · [Integracja z automatem](#arcade)
+<p align="center"><a href="#install">Zainstaluj na EdgeTX</a> · <a href="#story">Fabuła</a> · <a href="#fights">Walki z bossami</a> · <a href="#controls">Sterowanie z aparatury</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@ Pokonaj wszystkich dziewięciu bossów w rozdziale 1, żeby odblokować rozdzia�
 - **Milczący Strażnik zgłasza problem z RF.** Naciśnij **RTN**, wyłącz oba moduły RF w **Ustawieniach modelu** i otwórz Bad Reflex ponownie.
 
 ![Milczący Strażnik blokuje grę, gdy External RF jest włączone, i wskazuje obie opcje, które należy ustawić na Off](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## Integracja z automatem
-
-Bad Reflex działa w zgodnej aplikacji hosta korzystającej z Cabinet API v1. Eksport obejmuje rozdział 1 oraz osobny segment dla rozdziałów 2 i 3. [Instrukcja eksportu i integracji](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

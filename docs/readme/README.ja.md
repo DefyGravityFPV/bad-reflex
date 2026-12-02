@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 言語 · <strong>日本語</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">カラー画面を備えた EdgeTX 送信機で遊ぶ、ちょっと奇妙なボス戦ゲーム。</p>
 
-**[EdgeTX 用の最新版 ZIP をダウンロード](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[ほかのゲーム](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">EdgeTX 用の最新版 ZIP をダウンロード</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">ほかのゲーム</a></strong></p>
 
-[EdgeTX にインストール](#install) · [ストーリー](#story) · [ボス戦](#fights) · [送信機の操作](#controls) · [アーケード筐体への組み込み](#arcade)
+<p align="center"><a href="#install">EdgeTX にインストール</a> · <a href="#story">ストーリー</a> · <a href="#fights">ボス戦</a> · <a href="#controls">送信機の操作</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@
 - **静寂の番人が RF の問題を知らせる。** **RTN** を押し、**モデル設定**で RF モジュールを両方ともオフにしてから Bad Reflex を開き直します。
 
 ![外部RFがオンの間、静寂の番人がプレイを止め、オフにする必要がある二つの設定を表示する](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## アーケード筐体への組み込み
-
-Bad Reflex は Cabinet API v1 対応のホストアプリケーションで動作します。エクスポートには第1章と、第2章・第3章をまとめた別セグメントが含まれます。 [エクスポートと組み込みのガイド](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

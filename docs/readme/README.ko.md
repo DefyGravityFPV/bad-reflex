@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 언어 · <strong>한국어</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">컬러 화면이 달린 EdgeTX 조종기로 즐기는 작고 기묘한 보스전 게임입니다.</p>
 
-**[EdgeTX용 최신 ZIP 다운로드](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[다른 게임 보기](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">EdgeTX용 최신 ZIP 다운로드</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">다른 게임 보기</a></strong></p>
 
-[EdgeTX에 설치하기](#install) · [이야기](#story) · [보스전](#fights) · [조종기 조작](#controls) · [아케이드 캐비닛 통합](#arcade)
+<p align="center"><a href="#install">EdgeTX에 설치하기</a> · <a href="#story">이야기</a> · <a href="#fights">보스전</a> · <a href="#controls">조종기 조작</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@
 - **고요의 파수꾼이 RF 문제를 알립니다.** **RTN**을 누르고 **모델 설정**에서 두 RF 모듈을 모두 끈 다음 Bad Reflex를 다시 여세요.
 
 ![외부 RF가 켜져 있을 때 고요의 파수꾼이 게임을 막고, 꺼야 할 설정 두 가지를 보여 줍니다](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## 아케이드 캐비닛 통합
-
-Bad Reflex는 Cabinet API v1을 지원하는 호스트 애플리케이션에서 실행됩니다. 내보낸 파일에는 1장과 2장·3장이 담긴 별도 세그먼트가 포함됩니다. [내보내기 및 통합 안내](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

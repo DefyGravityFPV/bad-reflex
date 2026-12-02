@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 Lingue · <strong>Italiano</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">Un piccolo e strano gioco incentrato sugli scontri con i boss, per radiocomandi EdgeTX con schermo a colori.</p>
 
-**[Scarica l’ultimo ZIP per EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Altri giochi](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">Scarica l’ultimo ZIP per EdgeTX</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">Altri giochi</a></strong></p>
 
-[Installa su EdgeTX](#install) · [Storia](#story) · [Scontri con i boss](#fights) · [Comandi del radiocomando](#controls) · [Integrazione nel cabinato](#arcade)
+<p align="center"><a href="#install">Installa su EdgeTX</a> · <a href="#story">Storia</a> · <a href="#fights">Scontri con i boss</a> · <a href="#controls">Comandi del radiocomando</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@ Fai pratica in **Capitoli 2 + 3 → Comandi dei segnali**. Con la Bocca della Ca
 - **Il Guardiano del Silenzio segnala un problema RF.** Premi **RTN**, spegni entrambi i moduli RF in **Impostazioni modello** e riapri Bad Reflex.
 
 ![Il Guardiano del Silenzio blocca il gioco quando la RF esterna è attiva e mostra le due impostazioni che devono essere spente](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## Integrazione nel cabinato
-
-Bad Reflex funziona in un’applicazione host compatibile con Cabinet API v1. L’esportazione include il capitolo 1 e un segmento separato per i capitoli 2 e 3. [Guida all’esportazione e all’integrazione](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

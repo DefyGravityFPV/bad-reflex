@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 語言 · <strong>繁體中文（台灣）</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">一款在彩色螢幕 EdgeTX 遙控器上玩的古怪頭目戰小品。</p>
 
-**[下載最新版 EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[更多遊戲](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">下載最新版 EdgeTX ZIP</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">更多遊戲</a></strong></p>
 
-[在 EdgeTX 上安裝](#install) · [劇情](#story) · [頭目戰](#fights) · [遙控器操作](#controls) · [街機整合](#arcade)
+<p align="center"><a href="#install">在 EdgeTX 上安裝</a> · <a href="#story">劇情</a> · <a href="#fights">頭目戰</a> · <a href="#controls">遙控器操作</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@
 - **靜默守門人提示射頻問題。** 按 **RTN**，在**模型設定**中關閉兩個射頻模組，再重新開啟 Bad Reflex。
 
 ![外部射頻開啟時，靜默守門人阻止遊戲開始，並顯示兩項都必須關閉的設定](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## 街機整合
-
-Bad Reflex 可在相容 Cabinet API v1 的主程式中執行。匯出內容包含第 1 章，以及供第 2 章和第 3 章使用的獨立區段。 [匯出與整合指南](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

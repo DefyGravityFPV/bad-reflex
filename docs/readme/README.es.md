@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 Idiomas · <strong>Español</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">Un extraño juego de jefes para emisoras EdgeTX con pantalla a color.</p>
 
-**[Descargar el ZIP más reciente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Más juegos](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">Descargar el ZIP más reciente para EdgeTX</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">Más juegos</a></strong></p>
 
-[Instalar en EdgeTX](#install) · [Historia](#story) · [Combates contra jefes](#fights) · [Controles de la emisora](#controls) · [Integración con recreativas](#arcade)
+<p align="center"><a href="#install">Instalar en EdgeTX</a> · <a href="#story">Historia</a> · <a href="#fights">Combates contra jefes</a> · <a href="#controls">Controles de la emisora</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@ Practica en **Capítulos 2 y 3 → Mandos de señal**. En la Boca de Campana, ac
 - **El Guardián Silencioso indica un problema de RF.** Pulsa **RTN**, desactiva ambos módulos de RF en los **ajustes del modelo** y vuelve a abrir Bad Reflex.
 
 ![El Guardián bloquea el juego cuando External RF está activado e indica qué dos ajustes deben estar en Off](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## Integración con recreativas
-
-Bad Reflex funciona en una aplicación anfitriona compatible con Cabinet API v1. La exportación contiene el capítulo 1 y un segmento aparte para los capítulos 2 y 3. [Guía de exportación e integración](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 Языки · <strong>Русский</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">Небольшая странная игра о битвах с боссами для аппаратуры EdgeTX с цветным экраном.</p>
 
-**[Скачать последний ZIP для EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Другие игры](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">Скачать последний ZIP для EdgeTX</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">Другие игры</a></strong></p>
 
-[Установить на EdgeTX](#install) · [Сюжет](#story) · [Бои с боссами](#fights) · [Управление с передатчика](#controls) · [Интеграция с игровым автоматом](#arcade)
+<p align="center"><a href="#install">Установить на EdgeTX</a> · <a href="#story">Сюжет</a> · <a href="#fights">Бои с боссами</a> · <a href="#controls">Управление с передатчика</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@
 - **Безмолвный Страж сообщает о проблеме с радиомодулями.** Нажми **RTN**, отключи оба радиомодуля в **настройках модели** и снова открой Bad Reflex.
 
 ![Безмолвный страж блокирует игру, если включён External RF, и показывает, какие две настройки нужно перевести в Off](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## Интеграция с игровым автоматом
-
-Bad Reflex работает в совместимом приложении с поддержкой Cabinet API v1. Экспорт включает главу 1 и отдельный сегмент для глав 2 и 3. [Руководство по экспорту и интеграции](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 Sprachen · <strong>Deutsch</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">Ein sonderbares kleines Spiel voller Bosskämpfe für EdgeTX-Fernsteuerungen mit Farbdisplay.</p>
 
-**[Neueste EdgeTX-ZIP herunterladen](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Weitere Spiele](https://github.com/DefyGravityFPV/game-portfolio)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">Neueste EdgeTX-ZIP herunterladen</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio">Weitere Spiele</a></strong></p>
 
-[Auf EdgeTX installieren](#install) · [Geschichte](#story) · [Bosskämpfe](#fights) · [Steuerung](#controls) · [Arcade-Integration](#arcade)
+<p align="center"><a href="#install">Auf EdgeTX installieren</a> · <a href="#story">Geschichte</a> · <a href="#fights">Bosskämpfe</a> · <a href="#controls">Steuerung</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@ Besiege alle neun Bosse in Kapitel 1, um Kapitel 2 freizuschalten. Schließe Kap
 - **Der Stille Wächter meldet ein HF-Problem.** Drücke **RTN**, schalte beide HF-Module in den **Modelleinstellungen** aus und öffne Bad Reflex erneut.
 
 ![Der Stille Wächter sperrt das Spiel bei eingeschalteter externer HF und zeigt, welche beiden Einstellungen auf Aus stehen müssen](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## Arcade-Integration
-
-Bad Reflex läuft in einer kompatiblen Host-Anwendung mit Cabinet API v1. Der Export enthält Kapitel 1 und ein separates Segment für Kapitel 2 und 3. [Anleitung für Export und Integration](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 

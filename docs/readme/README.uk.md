@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
+<!-- Source README.md SHA256: 140f14eb3e69aec9126ca7e0eefcd27854d2f5e6a3fc8c53848c40cccbf971ba -->
 
 <details>
 <summary>🌐 Мови · <strong>Українська</strong></summary>
@@ -15,9 +15,9 @@
 
 <p align="center">Невелика химерна гра про бої з босами для пультів EdgeTX із кольоровим екраном.</p>
 
-**[Завантажити найновіший ZIP для EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Інші ігри](https://github.com/DefyGravityFPV/game-portfolio/blob/main/docs/readme/README.uk.md)**
+<p align="center"><strong><a href="https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip">Завантажити найновіший ZIP для EdgeTX</a></strong> &ensp;│&ensp; <strong><a href="https://github.com/DefyGravityFPV/game-portfolio/blob/main/docs/readme/README.uk.md">Інші ігри</a></strong></p>
 
-[Установити на EdgeTX](#install) · [Сюжет](#story) · [Бої з босами](#fights) · [Керування з пульта](#controls) · [Інтеграція з аркадним автоматом](#arcade)
+<p align="center"><a href="#install">Установити на EdgeTX</a> · <a href="#story">Сюжет</a> · <a href="#fights">Бої з босами</a> · <a href="#controls">Керування з пульта</a></p>
 
 <a name="install"></a>
 
@@ -107,12 +107,6 @@
 - **Тихий Вартовий повідомляє про проблему з радіомодулями.** Натисніть **RTN**, вимкніть обидва радіомодулі в **налаштуваннях моделі** й знову відкрийте Bad Reflex.
 
 ![Тихий Вартовий блокує гру через увімкнений External RF і показує два параметри, які треба встановити в Off](../media/bad-reflex-quiet-warden.png)
-
-<a name="arcade"></a>
-
-## Інтеграція з аркадним автоматом
-
-Bad Reflex працює в сумісній програмі з підтримкою Cabinet API v1. Експорт містить розділ 1 і окремий сегмент для розділів 2 і 3. [Посібник з експорту та інтеграції](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 
