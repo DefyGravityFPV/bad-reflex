@@ -1,0 +1,32 @@
+/.build/
+/dist/
+*.luac
+__pycache__/
+*.pyc
+/.venv/
+/.pytest_cache/
+*.log
+
+# Workstation and assistant overrides
+/.env
+/.env.*
+/.agents/
+/.aws/
+/.claude/
+/.codex/
+/.idea/
+/.vscode/
+/AGENTS.override.md
+/AGENTS.local.md
+/CLAUDE.local.md
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# EdgeTX runtime state and archived local speech
+/sd/RADIO/
+/sd/MODELS/
+/sd/LOGS/
+/sd/SCREENSHOTS/
+/sd/SCRIPTS/BadReflex/*.dat
+/sd/SCRIPTS/BadReflex/call-*.wav
