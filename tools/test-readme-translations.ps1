@@ -13,24 +13,24 @@ $ErrorActionPreference = 'Stop'
 $project = Split-Path -Parent $PSScriptRoot
 $translationDirectory = 'docs/readme'
 $editions = [ordered]@{
-    'README.md'         = 'English'
-    'README.es.md'      = 'Español'
-    'README.fr.md'      = 'Français'
-    'README.de.md'      = 'Deutsch'
-    'README.it.md'      = 'Italiano'
-    'README.pt-BR.md'   = 'Português (Brasil)'
-    'README.pl.md'      = 'Polski'
-    'README.ru.md'      = 'Русский'
-    'README.uk.md'      = 'Українська'
-    'README.ja.md'      = '日本語'
-    'README.ko.md'      = '한국어'
-    'README.zh-Hans.md' = '简体中文'
-    'README.zh-Hant.md' = '繁體中文（台灣）'
+    'README.md'         = @{ Name = 'English'; MenuLabel = 'Languages' }
+    'README.es.md'      = @{ Name = 'Español'; MenuLabel = 'Idiomas' }
+    'README.fr.md'      = @{ Name = 'Français'; MenuLabel = 'Langues' }
+    'README.de.md'      = @{ Name = 'Deutsch'; MenuLabel = 'Sprachen' }
+    'README.it.md'      = @{ Name = 'Italiano'; MenuLabel = 'Lingue' }
+    'README.pt-BR.md'   = @{ Name = 'Português (Brasil)'; MenuLabel = 'Idiomas' }
+    'README.pl.md'      = @{ Name = 'Polski'; MenuLabel = 'Języki' }
+    'README.ru.md'      = @{ Name = 'Русский'; MenuLabel = 'Языки' }
+    'README.uk.md'      = @{ Name = 'Українська'; MenuLabel = 'Мови' }
+    'README.ja.md'      = @{ Name = '日本語'; MenuLabel = '言語' }
+    'README.ko.md'      = @{ Name = '한국어'; MenuLabel = '언어' }
+    'README.zh-Hans.md' = @{ Name = '简体中文'; MenuLabel = '语言' }
+    'README.zh-Hant.md' = @{ Name = '繁體中文（台灣）'; MenuLabel = '語言' }
 }
 
 function Get-ReadmeLanguageBar([string]$CurrentEdition) {
     $links = foreach ($name in $editions.Keys) {
-        $label = $editions[$name]
+        $label = $editions[$name].Name
         if ($name -eq $CurrentEdition) { '<strong>{0}</strong>' -f $label }
         else {
             $href = $name
@@ -39,11 +39,17 @@ function Get-ReadmeLanguageBar([string]$CurrentEdition) {
             '<a href="{0}">{1}</a>' -f $href, $label
         }
     }
-    $rows = for ($first = 0; $first -lt $links.Count; $first += 7) {
-        $last = [Math]::Min($first + 6, $links.Count - 1)
-        '  ' + ($links[$first..$last] -join ' · ')
-    }
-    "<p align=`"center`">`n" + ($rows -join "`n  <br>`n") + "`n</p>"
+    $current = $editions[$CurrentEdition]
+    @(
+        '<details>'
+        ('<summary>🌐 {0} · <strong>{1}</strong></summary>' -f $current.MenuLabel, $current.Name)
+        ''
+        '<p>'
+        ('  ' + ($links -join ' · '))
+        '</p>'
+        ''
+        '</details>'
+    ) -join "`n"
 }
 
 if ($PSCmdlet.ParameterSetName -eq 'Navigation') {
@@ -54,7 +60,7 @@ if ($PSCmdlet.ParameterSetName -eq 'Navigation') {
 
 # Ignore a navigation-only edit. It does not change the English reading text.
 $english = [IO.File]::ReadAllText((Join-Path $project 'README.md')) -replace '\r\n?', "`n"
-$english = $english -creplace '\A<p align="center">[\s\S]*?</p>\n\n', ''
+$english = $english -creplace '\A<details>\n<summary>[^\n]*</summary>\n[\s\S]*?</details>\n\n', ''
 $bytes = [Text.Encoding]::UTF8.GetBytes($english)
 $sha = [Security.Cryptography.SHA256]::Create()
 try {
