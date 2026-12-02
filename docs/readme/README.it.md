@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
+<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <strong>Italiano</strong> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -10,7 +10,9 @@
 
 **[Scarica l’ultimo ZIP per EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[Installa su EdgeTX](#install) · [Comandi del radiocomando](#controls) · [Storia](#story) · [Scontri con i boss](#fights) · [Integrazione nel cabinato](#arcade)
+[Installa su EdgeTX](#install) · [Storia](#story) · [Scontri con i boss](#fights) · [Comandi del radiocomando](#controls) · [Integrazione nel cabinato](#arcade)
+
+![L’Airone di Vetro Nero porta un fusibile luminoso sopra i tetti intricati della città](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -23,30 +25,9 @@
 
 [Radiocomandi e firmware supportati](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Configurazione comune di EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## Comandi del radiocomando
-
-- **Guida la scintilla.** Usa lo stick di direzione. In modalità 2, di norma è quello destro.
-- **Usa i menu.** Gira la rotella o muovi leggermente lo stick di direzione. Seleziona con **Enter** o con l’interruttore a molla indicato sullo schermo.
-- **Metti in pausa o torna indietro.** Premi **RTN**.
-- **Suona le note nei capitoli 2 e 3.** Abbassa del tutto l’interruttore corrispondente per suonare, poi rialzalo completamente per riattivarlo. Su una TX15 di serie, **SA–SD** corrispondono alle corsie **1–4**.
-
-Puoi fare pratica in **Capitoli 2 + 3 → Comandi dei segnali**. Con la Bocca della Campana, aziona l’interruttore quando il centro della nota raggiunge la linea di battuta. Nel capitolo 3, guida la scintilla nel cerchio e aziona l’interruttore al segnale **SUONA ORA** (**PLAY NOW**). [Trova gli interruttori del tuo radiocomando](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### Aiuto per il radiocomando
-
-- **Bad Reflex non compare in Strumenti.** Verifica che `SCRIPTS/TOOLS/Bad Reflex.lua` sia sulla scheda SD. Copia la cartella **SCRIPTS** intera per consentire al gioco di trovare i file.
-- **La scintilla si sposta da sola o risponde allo stick sbagliato.** Apri **Configura comandi** (**Input Setup**). Usa **Calibra il centro** (**Calibrate center**) se si sposta da sola, oppure **Guida X** (**Steer X**) e **Guida Y** (**Steer Y**) per cambiare gli assi.
-- **Il Guardiano del Silenzio segnala un problema RF.** Premi **RTN**, spegni entrambi i moduli RF in **Impostazioni modello** e riapri Bad Reflex.
-
-![Il Guardiano del Silenzio blocca il gioco quando la RF esterna è attiva e mostra le due impostazioni che devono essere spente](../media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## L’ultima luce
-
-![L’Airone di Vetro Nero porta un fusibile luminoso sopra i tetti intricati della città](../media/readme-cover.webp)
 
 *In città si spensero tutte le luci. Solo un’insegna rimase accesa.*
 
@@ -103,6 +84,24 @@ Batti tutti e nove i boss del capitolo 1 per sbloccare il capitolo 2. Completa i
 | ![Una nota centrata sulla linea di battuta in una delle quattro corsie colorate, con le etichette fisse SA–SD sotto.](../media/bad-reflex-bellmouth.png) | ![La scintilla rossa in una strada storta sotto una mascella gigantesca, con un invito a passare per il varco](../media/bad-reflex-cartographer.png) |
 
 *Immagini di gioco catturate nel simulatore TX15.*
+
+<a name="controls"></a>
+
+## Comandi del radiocomando
+
+- **Direzione.** In modalità 2 usa lo stick destro.
+- **Menu.** Usa la rotella o lo stick di direzione. Seleziona con **Enter** o con l’interruttore indicato sullo schermo. **RTN** mette in pausa o torna indietro.
+- **Note.** Nei capitoli 2 e 3, abbassa del tutto l’interruttore indicato per suonare, poi rialzalo del tutto per riattivarlo. Su una TX15 di serie, **SA–SD** corrispondono alle corsie **1–4**.
+
+Fai pratica in **Capitoli 2 + 3 → Comandi dei segnali**. Con la Bocca della Campana, aziona l’interruttore quando il centro della nota raggiunge la linea di battuta. Nel capitolo 3 aspetta il segnale **SUONA ORA** (**PLAY NOW**). [Trova gli interruttori del tuo radiocomando](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## Aiuto per il radiocomando
+
+- **Bad Reflex non compare in Strumenti.** Verifica che `SCRIPTS/TOOLS/Bad Reflex.lua` sia sulla scheda SD. Copia la cartella **SCRIPTS** intera per consentire al gioco di trovare i file.
+- **La scintilla si sposta da sola o risponde allo stick sbagliato.** Apri **Configura comandi** (**Input Setup**). Usa **Calibra il centro** (**Calibrate center**) se si sposta da sola, oppure **Guida X** (**Steer X**) e **Guida Y** (**Steer Y**) per cambiare gli assi.
+- **Il Guardiano del Silenzio segnala un problema RF.** Premi **RTN**, spegni entrambi i moduli RF in **Impostazioni modello** e riapri Bad Reflex.
+
+![Il Guardiano del Silenzio blocca il gioco quando la RF esterna è attiva e mostra le due impostazioni che devono essere spente](../media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 

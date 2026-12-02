@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
+<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <strong>Français</strong> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -10,7 +10,9 @@
 
 **[Télécharger le dernier ZIP pour EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[Installer sur EdgeTX](#install) · [Commandes de la radio](#controls) · [Histoire](#story) · [Combats de boss](#fights) · [Intégration en borne d’arcade](#arcade)
+[Installer sur EdgeTX](#install) · [Histoire](#story) · [Combats de boss](#fights) · [Commandes de la radio](#controls) · [Intégration en borne d’arcade](#arcade)
+
+![Le Héron de verre noir emporte un fusible lumineux au-dessus des toits enchevêtrés de la ville](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -23,30 +25,9 @@
 
 [Radios et firmwares compatibles](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Configuration commune EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## Commandes de la radio
-
-- **Dirigez l’étincelle.** Utilisez le manche de direction. En mode 2, il s’agit par défaut du manche de droite.
-- **Naviguez dans les menus.** Tournez la molette ou poussez légèrement le manche de direction. Validez avec **Enter** ou l’interrupteur à rappel indiqué à l’écran.
-- **Mettez en pause ou revenez en arrière.** Appuyez sur **RTN**.
-- **Jouez les notes des chapitres 2 et 3.** Abaissez à fond l’interrupteur correspondant pour jouer, puis remontez-le à fond pour le réarmer. Sur une TX15 d’origine, **SA–SD** correspondent aux pistes **1–4**.
-
-Vous pouvez vous exercer dans **Chapitres 2 et 3 → Commandes de signal**. Face à la Gueule de cloche, actionnez l’interrupteur quand le centre de la note atteint la ligne de frappe. Au chapitre 3, dirigez l’étincelle dans le cercle et actionnez l’interrupteur quand **JOUE** (**PLAY NOW**) s’affiche. [Trouvez les interrupteurs de votre radio](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### Aide avec la radio
-
-- **Bad Reflex manque dans Outils.** Vérifiez que `SCRIPTS/TOOLS/Bad Reflex.lua` se trouve sur la carte SD. Copiez le dossier **SCRIPTS** entier pour que le jeu retrouve ses fichiers.
-- **L’étincelle dérive ou réagit au mauvais manche.** Ouvrez **Réglage des commandes** (**Input Setup**). En cas de dérive, utilisez **Calibrer le centre** (**Calibrate center**). Pour changer les axes, utilisez **Pilotage X** (**Steer X**) et **Pilotage Y** (**Steer Y**).
-- **Le Gardien silencieux signale un problème de RF.** Appuyez sur **RTN**, désactivez les deux modules RF dans les **réglages du modèle**, puis relancez Bad Reflex.
-
-![Le Gardien bloque le jeu quand External RF est activé et indique les deux réglages à passer sur Off](../media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## La dernière lumière
-
-![Le Héron de verre noir emporte un fusible lumineux au-dessus des toits enchevêtrés de la ville](../media/readme-cover.webp)
 
 *Toutes les lumières de la ville se sont éteintes. Une enseigne brille encore.*
 
@@ -103,6 +84,24 @@ Battez les neuf boss du chapitre 1 pour débloquer le chapitre 2. Terminez le ch
 | ![Une note centrée sur la ligne de frappe dans l’une des quatre pistes colorées, avec les repères fixes SA–SD en dessous.](../media/bad-reflex-bellmouth.png) | ![L’étincelle rouge dans une rue de travers sous une mâchoire géante, avec une consigne pour franchir l’ouverture](../media/bad-reflex-cartographer.png) |
 
 *Captures de la version anglaise dans le simulateur de la TX15.*
+
+<a name="controls"></a>
+
+## Commandes de la radio
+
+- **Direction.** En mode 2, utilisez le manche de droite.
+- **Menus.** Naviguez à la molette ou au manche de direction. Validez avec **Enter** ou l’interrupteur indiqué à l’écran. **RTN** met en pause ou revient en arrière.
+- **Notes.** Aux chapitres 2 et 3, abaissez à fond l’interrupteur indiqué pour jouer, puis remontez-le à fond pour le réarmer. Sur une TX15 d’origine, **SA–SD** correspondent aux pistes **1–4**.
+
+Entraînez-vous dans **Chapitres 2 et 3 → Commandes de signal**. Face à la Gueule de cloche, actionnez l’interrupteur quand le centre de la note atteint la ligne de frappe. Au chapitre 3, jouez quand **JOUE** (**PLAY NOW**) s’affiche. [Trouvez les interrupteurs de votre radio](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## Aide avec la radio
+
+- **Bad Reflex manque dans Outils.** Vérifiez que `SCRIPTS/TOOLS/Bad Reflex.lua` se trouve sur la carte SD. Copiez le dossier **SCRIPTS** entier pour que le jeu retrouve ses fichiers.
+- **L’étincelle dérive ou réagit au mauvais manche.** Ouvrez **Réglage des commandes** (**Input Setup**). En cas de dérive, utilisez **Calibrer le centre** (**Calibrate center**). Pour changer les axes, utilisez **Pilotage X** (**Steer X**) et **Pilotage Y** (**Steer Y**).
+- **Le Gardien silencieux signale un problème de RF.** Appuyez sur **RTN**, désactivez les deux modules RF dans les **réglages du modèle**, puis relancez Bad Reflex.
+
+![Le Gardien bloque le jeu quand External RF est activé et indique les deux réglages à passer sur Off](../media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 

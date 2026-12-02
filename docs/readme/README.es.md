@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
+<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <strong>Español</strong> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -10,7 +10,9 @@
 
 **[Descargar el ZIP más reciente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[Instalar en EdgeTX](#install) · [Controles de la emisora](#controls) · [Historia](#story) · [Combates contra jefes](#fights) · [Integración con recreativas](#arcade)
+[Instalar en EdgeTX](#install) · [Historia](#story) · [Combates contra jefes](#fights) · [Controles de la emisora](#controls) · [Integración con recreativas](#arcade)
+
+![La Garza de Cristal Negro lleva un fusible luminoso sobre los tejados enmarañados de la ciudad](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -23,30 +25,9 @@
 
 [Emisoras y firmware compatibles](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Configuración común de EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## Controles de la emisora
-
-- **Dirige la chispa.** Usa la palanca de dirección. En una emisora en modo 2, de forma predeterminada es la palanca derecha.
-- **Usa los menús.** Gira la rueda o mueve un poco la palanca de dirección. Para confirmar, pulsa **Enter** o acciona el interruptor con retorno que indique la pantalla.
-- **Pausa o vuelve atrás.** Pulsa **RTN**.
-- **Toca notas en los capítulos 2 y 3.** Baja hasta el tope el interruptor correspondiente para tocar y vuelve a subirlo hasta el tope para prepararlo. En una TX15 de fábrica, **SA–SD** corresponden a los carriles **1–4**.
-
-Puedes practicar en **Capítulos 2 y 3 → Mandos de señal**. En la Boca de Campana, acciona el interruptor cuando el centro de la nota llegue a la línea de pulsación. En el capítulo 3, lleva la chispa al anillo y acciona el interruptor cuando aparezca **TOCA YA** (**PLAY NOW**). [Consulta qué interruptores usa tu emisora](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### Ayuda con la emisora
-
-- **Bad Reflex no aparece en Herramientas.** Comprueba que `SCRIPTS/TOOLS/Bad Reflex.lua` esté en la tarjeta SD. Copia la carpeta **SCRIPTS** completa para que el juego encuentre todos sus archivos.
-- **La chispa se mueve sola o responde a la palanca equivocada.** Abre **Configurar mandos** (**Input Setup**). Usa **Calibrar centro** (**Calibrate center**) si se mueve sola, o **Dirección X** (**Steer X**) y **Dirección Y** (**Steer Y**) para cambiar los ejes.
-- **El Guardián Silencioso indica un problema de RF.** Pulsa **RTN**, desactiva ambos módulos de RF en los **ajustes del modelo** y vuelve a abrir Bad Reflex.
-
-![El Guardián bloquea el juego cuando External RF está activado e indica qué dos ajustes deben estar en Off](../media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## La última luz
-
-![La Garza de Cristal Negro lleva un fusible luminoso sobre los tejados enmarañados de la ciudad](../media/readme-cover.webp)
 
 *Se apagaron todas las luces de la ciudad. Quedó un solo letrero encendido.*
 
@@ -103,6 +84,24 @@ Derrota a los nueve jefes del capítulo 1 para desbloquear el capítulo 2. Compl
 | ![Una nota centrada en la línea de pulsación de uno de los cuatro carriles de colores, con las etiquetas fijas SA–SD debajo.](../media/bad-reflex-bellmouth.png) | ![La chispa roja en una calle torcida bajo una mandíbula gigante, con una indicación para pasar por la abertura](../media/bad-reflex-cartographer.png) |
 
 *Capturas de la versión en inglés en el simulador de la TX15.*
+
+<a name="controls"></a>
+
+## Controles de la emisora
+
+- **Dirección.** Usa la palanca derecha en modo 2.
+- **Menús.** Usa la rueda o la palanca de dirección. Confirma con **Enter** o con el interruptor indicado en pantalla. **RTN** pausa o vuelve atrás.
+- **Notas.** En los capítulos 2 y 3, baja el interruptor indicado hasta el tope para tocar y súbelo hasta el tope para volver a usarlo. En una TX15 de fábrica, **SA–SD** corresponden a los carriles **1–4**.
+
+Practica en **Capítulos 2 y 3 → Mandos de señal**. En la Boca de Campana, acciona el interruptor cuando el centro de la nota llegue a la línea de pulsación. En el capítulo 3, hazlo cuando aparezca **TOCA YA** (**PLAY NOW**). [Consulta qué interruptores usa tu emisora](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## Ayuda con la emisora
+
+- **Bad Reflex no aparece en Herramientas.** Comprueba que `SCRIPTS/TOOLS/Bad Reflex.lua` esté en la tarjeta SD. Copia la carpeta **SCRIPTS** completa para que el juego encuentre todos sus archivos.
+- **La chispa se mueve sola o responde a la palanca equivocada.** Abre **Configurar mandos** (**Input Setup**). Usa **Calibrar centro** (**Calibrate center**) si se mueve sola, o **Dirección X** (**Steer X**) y **Dirección Y** (**Steer Y**) para cambiar los ejes.
+- **El Guardián Silencioso indica un problema de RF.** Pulsa **RTN**, desactiva ambos módulos de RF en los **ajustes del modelo** y vuelve a abrir Bad Reflex.
+
+![El Guardián bloquea el juego cuando External RF está activado e indica qué dos ajustes deben estar en Off](../media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
+<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -10,7 +10,9 @@
 
 **[EdgeTX 用の最新版 ZIP をダウンロード](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[EdgeTX にインストール](#install) · [送信機の操作](#controls) · [ストーリー](#story) · [ボス戦](#fights) · [アーケード筐体への組み込み](#arcade)
+[EdgeTX にインストール](#install) · [ストーリー](#story) · [ボス戦](#fights) · [送信機の操作](#controls) · [アーケード筐体への組み込み](#arcade)
+
+![黒ガラスのサギが入り組んだ街の屋根の上を、光るヒューズをくわえて飛ぶ](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -23,30 +25,9 @@
 
 [対応する送信機とファームウェア](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [共通のEdgeTX設定ガイド](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## 送信機の操作
-
-- **火花を動かす。** 移動用スティックを使います。モード 2 では標準で右スティックです。
-- **メニューを操作する。** ホイールを回すか、移動用スティックを軽く倒します。決定は **Enter** または画面で案内されるスプリング式スイッチです。
-- **一時停止する、または戻る。** **RTN** を押します。
-- **第2章・第3章で音符を鳴らす。** 対応するスイッチを一番下まで倒すと鳴り、一番上まで戻すと次に鳴らせます。標準構成の TX15 では、**SA–SD** がレーン **1–4** に対応します。
-
-**第2章・第3章 → 合図操作の設定**で練習できます。鐘の喉では、音符の中心が判定ラインに達した瞬間にスイッチを操作します。第3章では火花をリングに入れ、**今だ** (**PLAY NOW**) の合図で操作します。 [送信機のスイッチ割り当てを確認](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### 送信機のトラブル対処
-
-- **Tools に Bad Reflex が表示されない。** SD カードに `SCRIPTS/TOOLS/Bad Reflex.lua` があるか確認してください。ゲームに必要なファイルをそろえるには、**SCRIPTS** フォルダーごとコピーします。
-- **火花が勝手に動く、または別のスティックに反応する。** **操作設定（Input Setup）**を開きます。勝手に動く場合は **中央を調整** (**Calibrate center**)、軸を変える場合は **移動 X** (**Steer X**) と **移動 Y** (**Steer Y**) を使います。
-- **静寂の番人が RF の問題を知らせる。** **RTN** を押し、**モデル設定**で RF モジュールを両方ともオフにしてから Bad Reflex を開き直します。
-
-![外部RFがオンの間、静寂の番人がプレイを止め、オフにする必要がある二つの設定を表示する](../media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## 最後の明かり
-
-![黒ガラスのサギが入り組んだ街の屋根の上を、光るヒューズをくわえて飛ぶ](../media/readme-cover.webp)
 
 *街じゅうの明かりが消えた。看板ひとつだけが、まだ光っていた。*
 
@@ -103,6 +84,24 @@
 | ![色分けされた四つのレーンの一つで、音符の中心が判定ラインに重なっています。下には固定のスイッチ名 SA〜SD が並びます。](../media/bad-reflex-bellmouth.png) | ![巨大なあごの下の曲がった通りに赤い火花がいる。隙間を抜けるよう表示されている](../media/bad-reflex-cartographer.png) |
 
 *TX15シミュレーターで撮影したプレイ画面。*
+
+<a name="controls"></a>
+
+## 送信機の操作
+
+- **操縦。** モード 2 では右スティックを使います。
+- **メニュー。** ホイールか移動用スティックで移動し、**Enter** または画面に表示されたスイッチで選びます。一時停止や戻る操作は **RTN**。
+- **音符。** 第2章・第3章では、表示されたスイッチを下まで倒して音を鳴らし、上まで戻すと再入力できます。標準の TX15 では、レーン **1–4** が **SA–SD** に対応します。
+
+**第2章・第3章 → 合図操作の設定**で練習できます。鐘の喉では音符の中心が判定ラインに達したらスイッチを操作し、第3章では **今だ** (**PLAY NOW**) の合図で操作します。 [送信機のスイッチ割り当てを確認](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## 送信機のトラブル対処
+
+- **Tools に Bad Reflex が表示されない。** SD カードに `SCRIPTS/TOOLS/Bad Reflex.lua` があるか確認してください。ゲームに必要なファイルをそろえるには、**SCRIPTS** フォルダーごとコピーします。
+- **火花が勝手に動く、または別のスティックに反応する。** **操作設定（Input Setup）**を開きます。勝手に動く場合は **中央を調整** (**Calibrate center**)、軸を変える場合は **移動 X** (**Steer X**) と **移動 Y** (**Steer Y**) を使います。
+- **静寂の番人が RF の問題を知らせる。** **RTN** を押し、**モデル設定**で RF モジュールを両方ともオフにしてから Bad Reflex を開き直します。
+
+![外部RFがオンの間、静寂の番人がプレイを止め、オフにする必要がある二つの設定を表示する](../media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 

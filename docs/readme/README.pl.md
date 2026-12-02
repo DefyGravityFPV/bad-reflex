@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
+<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <strong>Polski</strong>
@@ -10,7 +10,9 @@
 
 **[Pobierz najnowsze archiwum ZIP dla EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[Zainstaluj na EdgeTX](#install) · [Sterowanie z aparatury](#controls) · [Fabuła](#story) · [Walki z bossami](#fights) · [Integracja z automatem](#arcade)
+[Zainstaluj na EdgeTX](#install) · [Fabuła](#story) · [Walki z bossami](#fights) · [Sterowanie z aparatury](#controls) · [Integracja z automatem](#arcade)
+
+![Czapla z czarnego szkła niesie świecący bezpiecznik nad plątaniną miejskich dachów](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -23,30 +25,9 @@
 
 [Obsługiwane aparatury i wersje oprogramowania](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Wspólna instrukcja konfiguracji EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## Sterowanie z aparatury
-
-- **Steruj iskrą.** Użyj drążka kierunku. W trybie 2 domyślnie jest to prawy drążek.
-- **Obsługuj menu.** Obracaj pokrętłem lub lekko wychylaj drążek kierunku. Zatwierdzaj przyciskiem **Enter** lub przełącznikiem samopowrotnym wskazanym na ekranie.
-- **Wstrzymaj grę lub wróć.** Naciśnij **RTN**.
-- **Graj nuty w rozdziałach 2 i 3.** Przestaw właściwy przełącznik do końca w dół, aby zagrać, a potem do końca w górę, aby zagrać ponownie. W fabrycznej TX15 przełączniki **SA–SD** odpowiadają torom **1–4**.
-
-Możesz ćwiczyć w menu **Rozdziały 2 i 3 → Sterowanie sygnałami**. Przy Paszczy Dzwonu przestaw przełącznik, gdy środek nuty dotrze do linii trafienia. W rozdziale 3 wprowadź iskrę do pierścienia i przestaw przełącznik przy sygnale **ZAGRAJ** (**PLAY NOW**). [Sprawdź przełączniki swojej aparatury](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### Pomoc z aparaturą
-
-- **Bad Reflex nie pojawia się w Narzędziach.** Sprawdź, czy na karcie SD jest plik `SCRIPTS/TOOLS/Bad Reflex.lua`. Skopiuj cały folder **SCRIPTS**, żeby gra znalazła wszystkie potrzebne pliki.
-- **Iskra przesuwa się sama lub reaguje na niewłaściwy drążek.** Otwórz **Ustaw sterowanie** (**Input Setup**). Aby skorygować przesuwanie, użyj **Kalibruj środek** (**Calibrate center**). Aby zmienić osie, wybierz **Sterowanie X** (**Steer X**) i **Sterowanie Y** (**Steer Y**).
-- **Milczący Strażnik zgłasza problem z RF.** Naciśnij **RTN**, wyłącz oba moduły RF w **Ustawieniach modelu** i otwórz Bad Reflex ponownie.
-
-![Milczący Strażnik blokuje grę, gdy External RF jest włączone, i wskazuje obie opcje, które należy ustawić na Off](../media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## Ostatnie światło
-
-![Czapla z czarnego szkła niesie świecący bezpiecznik nad plątaniną miejskich dachów](../media/readme-cover.webp)
 
 *W mieście zgasły wszystkie światła. Tylko jeden szyld nadal świecił.*
 
@@ -103,6 +84,24 @@ Pokonaj wszystkich dziewięciu bossów w rozdziale 1, żeby odblokować rozdzia�
 | ![Nuta wyśrodkowana na linii trafienia na jednym z czterech kolorowych torów. Pod nimi są stałe oznaczenia przełączników SA–SD.](../media/bad-reflex-bellmouth.png) | ![Czerwona iskra na krzywej ulicy pod ogromną szczęką i wskazówka, by przelecieć przez szczelinę](../media/bad-reflex-cartographer.png) |
 
 *Zrzuty rozgrywki z symulatora TX15.*
+
+<a name="controls"></a>
+
+## Sterowanie z aparatury
+
+- **Ruch iskry.** W trybie 2 używaj prawego drążka.
+- **Menu.** Poruszaj się pokrętłem lub drążkiem kierunku. Zatwierdzaj przyciskiem **Enter** lub przełącznikiem wskazanym na ekranie. **RTN** wstrzymuje grę lub cofa do poprzedniego ekranu.
+- **Nuty.** W rozdziałach 2 i 3 przestaw wskazany przełącznik do końca w dół, aby zagrać, a potem do końca w górę, aby zagrać ponownie. W fabrycznej TX15 przełączniki **SA–SD** odpowiadają torom **1–4**.
+
+Ćwicz w menu **Rozdziały 2 i 3 → Sterowanie sygnałami**. Przy Paszczy Dzwonu przestaw przełącznik, gdy środek nuty dotrze do linii trafienia. W rozdziale 3 zagraj przy sygnale **ZAGRAJ** (**PLAY NOW**). [Sprawdź przełączniki swojej aparatury](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## Pomoc z aparaturą
+
+- **Bad Reflex nie pojawia się w Narzędziach.** Sprawdź, czy na karcie SD jest plik `SCRIPTS/TOOLS/Bad Reflex.lua`. Skopiuj cały folder **SCRIPTS**, żeby gra znalazła wszystkie potrzebne pliki.
+- **Iskra przesuwa się sama lub reaguje na niewłaściwy drążek.** Otwórz **Ustaw sterowanie** (**Input Setup**). Aby skorygować przesuwanie, użyj **Kalibruj środek** (**Calibrate center**). Aby zmienić osie, wybierz **Sterowanie X** (**Steer X**) i **Sterowanie Y** (**Steer Y**).
+- **Milczący Strażnik zgłasza problem z RF.** Naciśnij **RTN**, wyłącz oba moduły RF w **Ustawieniach modelu** i otwórz Bad Reflex ponownie.
+
+![Milczący Strażnik blokuje grę, gdy External RF jest włączone, i wskazuje obie opcje, które należy ustawić na Off](../media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 

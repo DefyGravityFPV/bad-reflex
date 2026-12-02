@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
+<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <strong>Português (Brasil)</strong> · <a href="README.pl.md">Polski</a>
@@ -10,7 +10,9 @@
 
 **[Baixar o ZIP mais recente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[Instalar no EdgeTX](#install) · [Comandos do rádio](#controls) · [História](#story) · [Lutas contra chefes](#fights) · [Integração com fliperama](#arcade)
+[Instalar no EdgeTX](#install) · [História](#story) · [Lutas contra chefes](#fights) · [Comandos do rádio](#controls) · [Integração com fliperama](#arcade)
+
+![A Garça de Vidro Negro carrega um fusível luminoso sobre os telhados emaranhados da cidade](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -23,30 +25,9 @@
 
 [Rádios e firmwares compatíveis](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Configuração comum do EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## Comandos do rádio
-
-- **Conduza a faísca.** Use o stick de direção. No modo 2, o padrão é o stick direito.
-- **Navegue pelos menus.** Gire o seletor ou dê um leve toque no stick de direção. Para selecionar, pressione **Enter** ou use a chave com retorno indicada na tela.
-- **Pause ou volte.** Pressione **RTN**.
-- **Toque notas nos capítulos 2 e 3.** Baixe a chave correspondente até o fim para tocar e levante-a até o fim para rearmá-la. Em um TX15 de fábrica, **SA–SD** correspondem às pistas **1–4**.
-
-Você pode praticar em **Capítulos 2 e 3 → Comandos de sinal**. Na Boca do Sino, acione a chave quando o centro da nota chegar à linha de acerto. No capítulo 3, conduza a faísca até o anel e acione a chave quando aparecer **TOQUE JÁ** (**PLAY NOW**). [Veja quais chaves seu rádio usa](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### Ajuda com o rádio
-
-- **Bad Reflex não aparece em Ferramentas.** Confira se `SCRIPTS/TOOLS/Bad Reflex.lua` está no cartão SD. Copie toda a pasta **SCRIPTS** para o jogo encontrar seus arquivos.
-- **A faísca se move sozinha ou responde ao stick errado.** Abra **Configurar comandos** (**Input Setup**). Use **Calibrar centro** (**Calibrate center**) para corrigir o desvio ou **Direção X** (**Steer X**) e **Direção Y** (**Steer Y**) para mudar os eixos.
-- **O Guardião Silencioso indica um problema de RF.** Pressione **RTN**, desligue os dois módulos de RF em **Configurar modelo** e abra Bad Reflex de novo.
-
-![O Guardião Silencioso bloqueia o jogo quando a RF externa está ligada e mostra as duas opções que precisam estar desligadas](../media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## A última luz
-
-![A Garça de Vidro Negro carrega um fusível luminoso sobre os telhados emaranhados da cidade](../media/readme-cover.webp)
 
 *Todas as luzes da cidade se apagaram. Só um letreiro ficou aceso.*
 
@@ -103,6 +84,24 @@ Derrote os nove chefes do capítulo 1 para desbloquear o capítulo 2. Termine o 
 | ![Uma nota centralizada na linha de acerto em uma das quatro pistas coloridas, com as etiquetas fixas SA–SD abaixo.](../media/bad-reflex-bellmouth.png) | ![A faísca vermelha numa rua torta sob uma mandíbula gigante, com uma indicação para passar pela abertura](../media/bad-reflex-cartographer.png) |
 
 *Imagens do jogo capturadas no simulador do TX15.*
+
+<a name="controls"></a>
+
+## Comandos do rádio
+
+- **Direção.** No modo 2, use o stick direito.
+- **Menus.** Navegue com o seletor giratório ou o stick de direção. Selecione com **Enter** ou com a chave indicada na tela. **RTN** pausa ou volta.
+- **Notas.** Nos capítulos 2 e 3, baixe a chave indicada até o fim para tocar e levante-a até o fim para rearmá-la. Em um TX15 de fábrica, **SA–SD** correspondem às pistas **1–4**.
+
+Pratique em **Capítulos 2 e 3 → Comandos de sinal**. Na Boca do Sino, acione a chave quando o centro da nota chegar à linha de acerto. No capítulo 3, toque quando aparecer **TOQUE JÁ** (**PLAY NOW**). [Veja quais chaves seu rádio usa](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## Ajuda com o rádio
+
+- **Bad Reflex não aparece em Ferramentas.** Confira se `SCRIPTS/TOOLS/Bad Reflex.lua` está no cartão SD. Copie toda a pasta **SCRIPTS** para o jogo encontrar seus arquivos.
+- **A faísca se move sozinha ou responde ao stick errado.** Abra **Configurar comandos** (**Input Setup**). Use **Calibrar centro** (**Calibrate center**) para corrigir o desvio ou **Direção X** (**Steer X**) e **Direção Y** (**Steer Y**) para mudar os eixos.
+- **O Guardião Silencioso indica um problema de RF.** Pressione **RTN**, desligue os dois módulos de RF em **Configurar modelo** e abra Bad Reflex de novo.
+
+![O Guardião Silencioso bloqueia o jogo quando a RF externa está ligada e mostra as duas opções que precisam estar desligadas](../media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 

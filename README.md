@@ -8,7 +8,9 @@
 
 **[Download the latest EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[Install on EdgeTX](#install) · [Radio controls](#controls) · [Story](#story) · [Boss fights](#fights) · [Arcade Cabinet Integration](#arcade)
+[Install on EdgeTX](#install) · [Story](#story) · [Boss fights](#fights) · [Radio controls](#controls) · [Arcade Cabinet Integration](#arcade)
+
+![The Black Glass Heron carries a glowing fuse over the city's tangled rooftops](docs/media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -21,30 +23,9 @@
 
 [Supported radios and firmware](docs/RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Shared EdgeTX setup](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## Radio controls
-
-- **Steer the spark.** Use the steering stick. On a Mode 2 radio, it defaults to the right stick.
-- **Use menus.** Turn the wheel or nudge the steering stick. Press **Enter** or use the spring switch shown on screen to select.
-- **Pause or go back.** Press **RTN**.
-- **Play notes in Chapters 2 and 3.** Flip the indicated switch fully down to play and fully up to rearm. On a stock TX15, **SA–SD** play lanes **1–4**.
-
-You can practice under **Chapters 2 + 3 → Signal Controls**. In the Bellmouth, flip when the note’s center reaches the strike line. In Chapter 3, steer into the ring and flip at **PLAY NOW**. [Find the switch bank for your radio](docs/RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### Radio help
-
-- **Bad Reflex is missing from Tools.** Check for `SCRIPTS/TOOLS/Bad Reflex.lua` on the SD card. Copy the whole **SCRIPTS** folder so the game can find its assets.
-- **The spark drifts or moves with the wrong stick.** Open **Input Setup**. Use **Calibrate center** for drift or **Steer X** and **Steer Y** to change the steering axes.
-- **The Quiet Warden reports an RF problem.** Press **RTN**, turn both RF modules off in **Model Setup**, then reopen Bad Reflex.
-
-![The Quiet Warden blocks play while External RF is on and shows both settings that must be Off](docs/media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## The last light
-
-![The Black Glass Heron carries a glowing fuse over the city's tangled rooftops](docs/media/readme-cover.webp)
 
 *Every light in town went out. One sign stayed on.*
 
@@ -101,6 +82,24 @@ Beat all nine bosses in Chapter 1 to unlock Chapter 2. Clear Chapter 2 to unlock
 | ![A note centered on the strike line in one of four colored lanes, with fixed switch labels SA–SD below.](docs/media/bad-reflex-bellmouth.png) | ![The red spark in a crooked street beneath a giant jaw, with a prompt to steer through the gap](docs/media/bad-reflex-cartographer.png) |
 
 *TX15 simulator captures.*
+
+<a name="controls"></a>
+
+## Radio controls
+
+- **Steer.** Use the right stick on a Mode 2 radio.
+- **Menus.** Move with the wheel or steering stick. Select with **Enter** or the switch shown on screen. **RTN** pauses or goes back.
+- **Notes.** In Chapters 2 and 3, flip the shown switch fully down to play and fully up to rearm. Stock TX15 lanes **1–4** use **SA–SD**.
+
+Practice in **Chapters 2 + 3 → Signal Controls**. In the Bellmouth, flip when the note’s center reaches the strike line. In Chapter 3, flip at **PLAY NOW**. [Switch layouts by radio](docs/RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## Radio help
+
+- **Bad Reflex is missing from Tools.** Check for `SCRIPTS/TOOLS/Bad Reflex.lua` on the SD card. Copy the whole **SCRIPTS** folder so the game can find its assets.
+- **The spark drifts or moves with the wrong stick.** Open **Input Setup**. Use **Calibrate center** for drift or **Steer X** and **Steer Y** to change the steering axes.
+- **The Quiet Warden reports an RF problem.** Press **RTN**, turn both RF modules off in **Model Setup**, then reopen Bad Reflex.
+
+![The Quiet Warden blocks play while External RF is on and shows both settings that must be Off](docs/media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 

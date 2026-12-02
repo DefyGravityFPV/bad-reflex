@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
+<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <strong>Deutsch</strong> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -10,7 +10,9 @@
 
 **[Neueste EdgeTX-ZIP herunterladen](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[Auf EdgeTX installieren](#install) · [Steuerung](#controls) · [Geschichte](#story) · [Bosskämpfe](#fights) · [Arcade-Integration](#arcade)
+[Auf EdgeTX installieren](#install) · [Geschichte](#story) · [Bosskämpfe](#fights) · [Steuerung](#controls) · [Arcade-Integration](#arcade)
+
+![Der Reiher aus Schwarzglas trägt eine leuchtende Sicherung über die verwinkelten Dächer der Stadt](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -23,30 +25,9 @@
 
 [Unterstützte Fernsteuerungen und Firmware](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Allgemeine EdgeTX-Einrichtung](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## Steuerung
-
-- **Lenke den Funken.** Verwende den Steuerknüppel. Bei einer Fernsteuerung im Modus 2 ist das standardmäßig der rechte Knüppel.
-- **Bediene die Menüs.** Verwende das Drehrad oder lenke den Steuerknüppel leicht aus. Bestätige mit **Enter** oder dem angezeigten Federschalter.
-- **Pausiere oder gehe zurück.** Drücke **RTN**.
-- **Spiele Noten in Kapitel 2 und 3.** Lege den entsprechenden Schalter zum Spielen ganz nach unten und dann ganz nach oben, um ihn wieder zu aktivieren. Bei einer serienmäßigen TX15 entsprechen **SA–SD** den Spuren **1–4**.
-
-Unter **Kapitel 2 und 3 → Signalsteuerung** kannst du üben. Beim Glockenmaul betätigst du den Schalter, wenn die Mitte der Note die Trefferlinie erreicht. Steuere in Kapitel 3 in den Ring und betätige den Schalter bei **JETZT** (**PLAY NOW**). [Schalterbelegung deiner Fernsteuerung](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### Hilfe zur Fernsteuerung
-
-- **Bad Reflex fehlt unter Tools.** Prüfe, ob `SCRIPTS/TOOLS/Bad Reflex.lua` auf der SD-Karte vorhanden ist. Kopiere den gesamten Ordner **SCRIPTS**, damit das Spiel seine Dateien findet.
-- **Der Funke driftet oder reagiert auf den falschen Knüppel.** Öffne **Steuerung** (**Input Setup**). Wähle bei Drift **Mitte kalibrieren** (**Calibrate center**) oder ändere die Steuerachsen unter **Steuerung X** (**Steer X**) und **Steuerung Y** (**Steer Y**).
-- **Der Stille Wächter meldet ein HF-Problem.** Drücke **RTN**, schalte beide HF-Module in den **Modelleinstellungen** aus und öffne Bad Reflex erneut.
-
-![Der Stille Wächter sperrt das Spiel bei eingeschalteter externer HF und zeigt, welche beiden Einstellungen auf Aus stehen müssen](../media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## Das letzte Licht
-
-![Der Reiher aus Schwarzglas trägt eine leuchtende Sicherung über die verwinkelten Dächer der Stadt](../media/readme-cover.webp)
 
 *In der ganzen Stadt gingen die Lichter aus. Nur ein Schild leuchtete weiter.*
 
@@ -103,6 +84,24 @@ Besiege alle neun Bosse in Kapitel 1, um Kapitel 2 freizuschalten. Schließe Kap
 | ![Eine Note liegt mittig auf der Trefferlinie einer von vier farbigen Spuren. Darunter stehen die festen Schalterbezeichnungen SA–SD.](../media/bad-reflex-bellmouth.png) | ![Der rote Funke in einer schiefen Gasse unter einem riesigen Kiefer mit der Aufforderung, durch die Lücke zu steuern](../media/bad-reflex-cartographer.png) |
 
 *Spielaufnahmen aus dem TX15-Simulator.*
+
+<a name="controls"></a>
+
+## Steuerung
+
+- **Lenken.** Im Modus 2 mit dem rechten Knüppel.
+- **Menüs.** Navigiere mit dem Drehrad oder Steuerknüppel. Bestätige mit **Enter** oder dem angezeigten Schalter. **RTN** pausiert das Spiel oder führt zurück.
+- **Noten.** Lege in Kapitel 2 und 3 den angezeigten Schalter zum Spielen ganz nach unten und zum erneuten Spielen ganz nach oben. Bei der serienmäßigen TX15 sind **SA–SD** den Spuren **1–4** zugeordnet.
+
+Übe unter **Kapitel 2 und 3 → Signalsteuerung**. Beim Glockenmaul betätigst du den Schalter, wenn die Notenmitte die Trefferlinie erreicht. Betätige ihn in Kapitel 3 bei **JETZT** (**PLAY NOW**). [Schalterbelegung deiner Fernsteuerung](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## Hilfe zur Fernsteuerung
+
+- **Bad Reflex fehlt unter Tools.** Prüfe, ob `SCRIPTS/TOOLS/Bad Reflex.lua` auf der SD-Karte vorhanden ist. Kopiere den gesamten Ordner **SCRIPTS**, damit das Spiel seine Dateien findet.
+- **Der Funke driftet oder reagiert auf den falschen Knüppel.** Öffne **Steuerung** (**Input Setup**). Wähle bei Drift **Mitte kalibrieren** (**Calibrate center**) oder ändere die Steuerachsen unter **Steuerung X** (**Steer X**) und **Steuerung Y** (**Steer Y**).
+- **Der Stille Wächter meldet ein HF-Problem.** Drücke **RTN**, schalte beide HF-Module in den **Modelleinstellungen** aus und öffne Bad Reflex erneut.
+
+![Der Stille Wächter sperrt das Spiel bei eingeschalteter externer HF und zeigt, welche beiden Einstellungen auf Aus stehen müssen](../media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 

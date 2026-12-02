@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
+<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -10,7 +10,9 @@
 
 **[下載最新版 EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[在 EdgeTX 上安裝](#install) · [遙控器操作](#controls) · [劇情](#story) · [頭目戰](#fights) · [街機整合](#arcade)
+[在 EdgeTX 上安裝](#install) · [劇情](#story) · [頭目戰](#fights) · [遙控器操作](#controls) · [街機整合](#arcade)
+
+![黑玻璃蒼鷺叼著一根發光的保險絲，飛過錯綜交疊的屋頂](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -23,30 +25,9 @@
 
 [支援的遙控器和韌體](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [通用 EdgeTX 設定指南](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## 遙控器操作
-
-- **控制火花。** 使用控制移動的搖桿。Mode 2 預設使用右搖桿。
-- **操作選單。** 轉動滾輪或輕推搖桿。按 **Enter**，或用畫面提示的自動回彈開關確認。
-- **暫停或返回。** 按 **RTN**。
-- **演奏第 2 章和第 3 章的音符。** 將對應開關往下撥到底來演奏，再往上撥到底，才能再次演奏。出廠配置的 TX15 上，**SA–SD** 對應 **1–4 號軌道**。
-
-可以在 **第2章和第3章 → 訊號輸入** 中練習。對上吞時之鐘時，在音符中心到達判定線的瞬間撥動開關。第 3 章中，將火花移入圓環，看到 **現在演奏** (**PLAY NOW**) 提示時撥動開關。 [查詢遙控器的開關配置](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### 遙控器疑難排解
-
-- **Tools 裡找不到 Bad Reflex。** 確認 SD 卡上有 `SCRIPTS/TOOLS/Bad Reflex.lua`。請複製整個 **SCRIPTS** 資料夾，讓遊戲能找到所需檔案。
-- **火花自行飄動，或由錯誤的搖桿控制。** 開啟 **輸入設定（Input Setup）**。使用 **校準中點** (**Calibrate center**) 修正飄移，或用 **轉向 X 軸** (**Steer X**) 和 **轉向 Y 軸** (**Steer Y**) 更改控制軸。
-- **靜默守門人提示射頻問題。** 按 **RTN**，在**模型設定**中關閉兩個射頻模組，再重新開啟 Bad Reflex。
-
-![外部射頻開啟時，靜默守門人阻止遊戲開始，並顯示兩項都必須關閉的設定](../media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## 最後一道光
-
-![黑玻璃蒼鷺叼著一根發光的保險絲，飛過錯綜交疊的屋頂](../media/readme-cover.webp)
 
 *全城的燈都熄了。只剩一塊招牌還亮著。*
 
@@ -103,6 +84,24 @@
 | ![四條彩色節奏軌道中，一條軌道上的音符中心與判定線重合。下方是固定的開關標籤 SA–SD。](../media/bad-reflex-bellmouth.png) | ![紅色火花位在巨大下顎下方的一條彎曲街道上，畫面提示從缺口穿過去](../media/bad-reflex-cartographer.png) |
 
 *遊戲畫面擷取自 TX15 模擬器。*
+
+<a name="controls"></a>
+
+## 遙控器操作
+
+- **操控。** Mode 2 使用右搖桿。
+- **選單。** 用滾輪或搖桿移動選項，按 **Enter** 或用畫面提示的開關確認。按 **RTN** 暫停或返回。
+- **音符。** 在第 2、3 章，把提示的開關往下撥到底來演奏，再往上撥到底，為下一次操作做準備。出廠配置的 TX15 上，**1–4 號軌道**對應 **SA–SD**。
+
+前往 **第2章和第3章 → 訊號輸入** 練習。對上吞時之鐘時，在音符中心到達判定線時撥動開關。第 3 章則在出現 **現在演奏** (**PLAY NOW**) 提示時撥動。 [查詢遙控器的開關配置](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## 遙控器疑難排解
+
+- **Tools 裡找不到 Bad Reflex。** 確認 SD 卡上有 `SCRIPTS/TOOLS/Bad Reflex.lua`。請複製整個 **SCRIPTS** 資料夾，讓遊戲能找到所需檔案。
+- **火花自行飄動，或由錯誤的搖桿控制。** 開啟 **輸入設定（Input Setup）**。使用 **校準中點** (**Calibrate center**) 修正飄移，或用 **轉向 X 軸** (**Steer X**) 和 **轉向 Y 軸** (**Steer Y**) 更改控制軸。
+- **靜默守門人提示射頻問題。** 按 **RTN**，在**模型設定**中關閉兩個射頻模組，再重新開啟 Bad Reflex。
+
+![外部射頻開啟時，靜默守門人阻止遊戲開始，並顯示兩項都必須關閉的設定](../media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
+<!-- Source README.md SHA256: 263021d15ee4e976c05fefc3a97bd6af17d4f77c98ba00fcf6c7f2d688289644 -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -10,7 +10,9 @@
 
 **[EdgeTX용 최신 ZIP 다운로드](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
 
-[EdgeTX에 설치하기](#install) · [조종기 조작](#controls) · [이야기](#story) · [보스전](#fights) · [아케이드 캐비닛 통합](#arcade)
+[EdgeTX에 설치하기](#install) · [이야기](#story) · [보스전](#fights) · [조종기 조작](#controls) · [아케이드 캐비닛 통합](#arcade)
+
+![검은 유리 왜가리가 복잡하게 얽힌 도시의 지붕 위로 빛나는 퓨즈를 물고 날아갑니다](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -23,30 +25,9 @@
 
 [지원되는 조종기 및 펌웨어](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [EdgeTX 공통 설정 안내](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
 
-<a name="controls"></a>
-
-## 조종기 조작
-
-- **불꽃을 조종하세요.** 조종 스틱을 사용하세요. 모드 2에서는 기본적으로 오른쪽 스틱을 사용합니다.
-- **메뉴를 조작하세요.** 휠을 돌리거나 조종 스틱을 살짝 움직이세요. **Enter**를 누르거나 화면에 표시된 자동 복귀 스위치로 선택할 수 있습니다.
-- **일시 정지하거나 돌아가세요.** **RTN**을 누르세요.
-- **2장과 3장의 음표를 연주하세요.** 해당 스위치를 아래로 끝까지 내려 연주하고 위로 끝까지 올려 다시 사용할 수 있게 하세요. 기본 구성의 TX15에서는 **SA–SD**가 **1–4번 레인**에 해당합니다.
-
-**2장·3장 → 신호 조작 설정**에서 연습할 수 있습니다. 종의 목구멍에서는 음표의 가운데가 판정선에 닿을 때 스위치를 조작하세요. 3장에서는 불꽃을 고리 안으로 이동시킨 뒤 **지금 연주** (**PLAY NOW**)가 표시될 때 스위치를 조작하세요. [조종기의 스위치 배치 확인](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-### 조종기 문제 해결
-
-- **도구 메뉴에 Bad Reflex가 표시되지 않습니다.** SD 카드에 `SCRIPTS/TOOLS/Bad Reflex.lua`가 있는지 확인하세요. 게임에 필요한 파일이 모두 들어 있는 **SCRIPTS** 폴더 전체를 복사하세요.
-- **불꽃이 저절로 움직이거나 다른 스틱에 반응합니다.** **조작 설정**(**Input Setup**)을 여세요. 자체 움직임을 보정하려면 **중앙 보정** (**Calibrate center**), 조종축을 바꾸려면 **조종 X** (**Steer X**)와 **조종 Y** (**Steer Y**)를 사용하세요.
-- **고요의 파수꾼이 RF 문제를 알립니다.** **RTN**을 누르고 **모델 설정**에서 두 RF 모듈을 모두 끈 다음 Bad Reflex를 다시 여세요.
-
-![외부 RF가 켜져 있을 때 고요의 파수꾼이 게임을 막고, 꺼야 할 설정 두 가지를 보여 줍니다](../media/bad-reflex-quiet-warden.png)
-
 <a name="story"></a>
 
 ## 마지막 빛
-
-![검은 유리 왜가리가 복잡하게 얽힌 도시의 지붕 위로 빛나는 퓨즈를 물고 날아갑니다](../media/readme-cover.webp)
 
 *도시의 모든 불이 꺼졌다. 간판 하나만 빛나고 있었다.*
 
@@ -103,6 +84,24 @@
 | ![색이 다른 네 레인 중 하나에서 음표의 가운데가 판정선에 놓여 있고, 아래에는 고정 스위치 이름 SA–SD가 보입니다.](../media/bad-reflex-bellmouth.png) | ![거대한 턱 아래 비뚤어진 거리에 있는 붉은 불꽃과 틈을 지나가라는 화면 안내](../media/bad-reflex-cartographer.png) |
 
 *TX15 시뮬레이터에서 촬영한 플레이 화면입니다.*
+
+<a name="controls"></a>
+
+## 조종기 조작
+
+- **조종.** 모드 2에서는 오른쪽 스틱을 사용합니다.
+- **메뉴.** 휠이나 조종 스틱으로 이동하고 **Enter**나 화면에 표시된 스위치로 선택합니다. 일시 정지하거나 돌아가려면 **RTN**을 누르세요.
+- **음표.** 2장과 3장에서는 표시된 스위치를 아래로 끝까지 내려 연주하고, 위로 끝까지 올려 다음 입력을 준비합니다. 기본 TX15의 **1–4번 레인**은 **SA–SD**에 해당합니다.
+
+**2장·3장 → 신호 조작 설정**에서 연습하세요. 종의 목구멍에서는 음표의 가운데가 판정선에 닿을 때, 3장에서는 **지금 연주** (**PLAY NOW**)가 표시될 때 스위치를 조작하세요. [조종기의 스위치 배치 확인](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+## 조종기 문제 해결
+
+- **도구 메뉴에 Bad Reflex가 표시되지 않습니다.** SD 카드에 `SCRIPTS/TOOLS/Bad Reflex.lua`가 있는지 확인하세요. 게임에 필요한 파일이 모두 들어 있는 **SCRIPTS** 폴더 전체를 복사하세요.
+- **불꽃이 저절로 움직이거나 다른 스틱에 반응합니다.** **조작 설정**(**Input Setup**)을 여세요. 자체 움직임을 보정하려면 **중앙 보정** (**Calibrate center**), 조종축을 바꾸려면 **조종 X** (**Steer X**)와 **조종 Y** (**Steer Y**)를 사용하세요.
+- **고요의 파수꾼이 RF 문제를 알립니다.** **RTN**을 누르고 **모델 설정**에서 두 RF 모듈을 모두 끈 다음 Bad Reflex를 다시 여세요.
+
+![외부 RF가 켜져 있을 때 고요의 파수꾼이 게임을 막고, 꺼야 할 설정 두 가지를 보여 줍니다](../media/bad-reflex-quiet-warden.png)
 
 <a name="arcade"></a>
 
