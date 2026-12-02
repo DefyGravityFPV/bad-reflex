@@ -2,7 +2,7 @@
 
 [Bad Reflex](../README.md) · [Contributor checks](../CONTRIBUTING.md#baseline)
 
-Bad Reflex uses the stock **SYS → Tools** launcher on color EdgeTX radios. Use the firmware and SD contents for the exact transmitter target and a dedicated game model with **Internal RF** and **External RF** off.
+Bad Reflex uses the stock **SYS → Tools** launcher on color-screen EdgeTX radios. Use the firmware and SD contents for the exact transmitter target and a dedicated game model with **Internal RF** and **External RF** off.
 
 ## Firmware floors and stock confirm controls
 

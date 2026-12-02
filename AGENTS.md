@@ -1,6 +1,6 @@
 # Working on Bad Reflex
 
-Bad Reflex is a Lua 5.3 game for EdgeTX color radios. The standalone game opens from **SYS → Tools → Bad Reflex** and contains three chapters. Arcade Cabinet Integration exports Chapter 1 and a separate Chapter 2 and 3 segment for a compatible Cabinet API v1 host. Keep gameplay rules in the shared Lua where both targets already use them.
+Bad Reflex is a Lua 5.3 game for color-screen EdgeTX radios. The standalone game opens from **SYS → Tools → Bad Reflex** and contains three chapters. Arcade Cabinet Integration exports Chapter 1 and a separate Chapter 2 and 3 segment for a compatible Cabinet API v1 host. Keep gameplay rules in the shared Lua where both targets already use them.
 
 ## Start here
 

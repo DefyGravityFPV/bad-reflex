@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 言語 · <strong>日本語</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="黒ガラスのサギが入り組んだ街の屋根の上を、光るヒューズをくわえて飛ぶ"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">カラー画面を備えた EdgeTX 送信機で遊ぶ、ちょっと奇妙なボス戦ゲーム。</p>
 
 **[EdgeTX 用の最新版 ZIP をダウンロード](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[ほかのゲーム](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [EdgeTX にインストール](#install) · [ストーリー](#story) · [ボス戦](#fights) · [送信機の操作](#controls) · [アーケード筐体への組み込み](#arcade)
-
-![黒ガラスのサギが入り組んだ街の屋根の上を、光るヒューズをくわえて飛ぶ](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *街じゅうの明かりが消えた。看板ひとつだけが、まだ光っていた。*
 
-**Bad Reflex** は、カラー画面を備えた **EdgeTX** 送信機で遊ぶ、ちょっと奇妙なボス戦ゲーム。時計はうそをつき、家具は聞き耳を立て、鐘は鳴らした音を返せとせがむ。そんな街を、小さな赤い火花になって進みます。
+時計はうそをつき、家具は聞き耳を立て、鐘は鳴らした音を返せとせがむ。そんな街を、小さな赤い火花になって進みます。
 
 黒ガラスのサギが、街に残った最後のヒューズを盗んだ。真鍮の表面には部屋番号が刻まれている。置くと、カチ、カチと音がする。
 

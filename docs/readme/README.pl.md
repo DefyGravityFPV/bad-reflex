@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 Języki · <strong>Polski</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="Czapla z czarnego szkła niesie świecący bezpiecznik nad plątaniną miejskich dachów"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">Osobliwa gra o starciach z bossami na aparatury EdgeTX z kolorowym ekranem.</p>
 
 **[Pobierz najnowsze archiwum ZIP dla EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Więcej gier](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Zainstaluj na EdgeTX](#install) · [Fabuła](#story) · [Walki z bossami](#fights) · [Sterowanie z aparatury](#controls) · [Integracja z automatem](#arcade)
-
-![Czapla z czarnego szkła niesie świecący bezpiecznik nad plątaniną miejskich dachów](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *W mieście zgasły wszystkie światła. Tylko jeden szyld nadal świecił.*
 
-**Bad Reflex** to osobliwa gra o starciach z bossami na aparatury **EdgeTX** z kolorowym ekranem. Sterujesz czerwoną iskrą w mieście, w którym zegary kłamią, meble podsłuchują, a dzwon może poprosić, żeby zagrać to, co właśnie wybił.
+Sterujesz czerwoną iskrą w mieście, w którym zegary kłamią, meble podsłuchują, a dzwon może poprosić, żeby zagrać to, co właśnie wybił.
 
 Czapla z czarnego szkła kradnie ostatni bezpiecznik w mieście. W mosiądzu wydrapano numer pokoju. Gdy odkładasz bezpiecznik, zaczyna tykać.
 

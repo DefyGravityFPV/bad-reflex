@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 語言 · <strong>繁體中文（台灣）</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="黑玻璃蒼鷺叼著一根發光的保險絲，飛過錯綜交疊的屋頂"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">一款在彩色螢幕 EdgeTX 遙控器上玩的古怪頭目戰小品。</p>
 
 **[下載最新版 EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[更多遊戲](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [在 EdgeTX 上安裝](#install) · [劇情](#story) · [頭目戰](#fights) · [遙控器操作](#controls) · [街機整合](#arcade)
-
-![黑玻璃蒼鷺叼著一根發光的保險絲，飛過錯綜交疊的屋頂](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *全城的燈都熄了。只剩一塊招牌還亮著。*
 
-**Bad Reflex** 是一款在彩色螢幕 **EdgeTX** 遙控器上玩的古怪頭目戰小品。你化作一簇紅色火花，穿梭在一座鐘錶會說謊、家具會偷聽、連鐘都會要求你把剛才的聲音再奏一遍的城市裡。
+你化作一簇紅色火花，穿梭在一座鐘錶會說謊、家具會偷聽、連鐘都會要求你把剛才的聲音再奏一遍的城市裡。
 
 黑玻璃蒼鷺偷走了城裡最後一根保險絲。黃銅外殼上刻著一個房號。把保險絲放下，就會聽見滴答聲。
 

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 Idiomas · <strong>Português (Brasil)</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="A Garça de Vidro Negro carrega um fusível luminoso sobre os telhados emaranhados da cidade"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">Um jogo curto e estranho de batalhas contra chefes, feito para rádios EdgeTX com tela colorida.</p>
 
 **[Baixar o ZIP mais recente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Mais jogos](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Instalar no EdgeTX](#install) · [História](#story) · [Lutas contra chefes](#fights) · [Comandos do rádio](#controls) · [Integração com fliperama](#arcade)
-
-![A Garça de Vidro Negro carrega um fusível luminoso sobre os telhados emaranhados da cidade](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *Todas as luzes da cidade se apagaram. Só um letreiro ficou aceso.*
 
-**Bad Reflex** é um jogo curto e estranho de batalhas contra chefes, feito para rádios **EdgeTX** com tela colorida. Você é uma faísca vermelha numa cidade onde os relógios mentem, os móveis escutam e um sino pode pedir que você repita o que ele acabou de tocar.
+Você é uma faísca vermelha numa cidade onde os relógios mentem, os móveis escutam e um sino pode pedir que você repita o que ele acabou de tocar.
 
 A Garça de Vidro Negro rouba o último fusível da cidade. Há um número de quarto gravado no latão. Quando você o põe no chão, ele começa a fazer tique-taque.
 

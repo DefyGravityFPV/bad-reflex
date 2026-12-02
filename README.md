@@ -7,13 +7,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="docs/media/readme-cover.webp" alt="The Black Glass Heron carries a glowing fuse over the city's tangled rooftops"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">A strange little boss game for color-screen EdgeTX radios.</p>
 
 **[Download the latest EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[More games](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Install on EdgeTX](#install) · [Story](#story) · [Boss fights](#fights) · [Radio controls](#controls) · [Arcade Cabinet Integration](#arcade)
-
-![The Black Glass Heron carries a glowing fuse over the city's tangled rooftops](docs/media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -32,7 +34,7 @@
 
 *Every light in town went out. One sign stayed on.*
 
-**Bad Reflex** is a strange little boss game for color **EdgeTX** radios. You play a red spark in a city where the clocks lie, the furniture listens, and a bell can ask you to play it back.
+You play a red spark in a city where the clocks lie, the furniture listens, and a bell can ask you to play it back.
 
 The Black Glass Heron steals the city’s last fuse. There’s a room number scratched into the brass. It ticks when you put it down.
 

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 Idiomas · <strong>Español</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="La Garza de Cristal Negro lleva un fusible luminoso sobre los tejados enmarañados de la ciudad"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">Un extraño juego de jefes para emisoras EdgeTX con pantalla a color.</p>
 
 **[Descargar el ZIP más reciente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Más juegos](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Instalar en EdgeTX](#install) · [Historia](#story) · [Combates contra jefes](#fights) · [Controles de la emisora](#controls) · [Integración con recreativas](#arcade)
-
-![La Garza de Cristal Negro lleva un fusible luminoso sobre los tejados enmarañados de la ciudad](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *Se apagaron todas las luces de la ciudad. Quedó un solo letrero encendido.*
 
-**Bad Reflex** es un extraño juego de jefes para emisoras **EdgeTX** con pantalla a color. Eres una chispa roja en una ciudad donde los relojes mienten, los muebles escuchan y una campana puede pedirte que repitas lo que acaba de tocar.
+Eres una chispa roja en una ciudad donde los relojes mienten, los muebles escuchan y una campana puede pedirte que repitas lo que acaba de tocar.
 
 La Garza de Cristal Negro roba el último fusible. Tiene un número de habitación grabado en el latón. Cuando lo dejas en el suelo, hace tictac.
 

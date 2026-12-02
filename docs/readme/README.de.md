@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 Sprachen · <strong>Deutsch</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="Der Reiher aus Schwarzglas trägt eine leuchtende Sicherung über die verwinkelten Dächer der Stadt"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">Ein sonderbares kleines Spiel voller Bosskämpfe für EdgeTX-Fernsteuerungen mit Farbdisplay.</p>
 
 **[Neueste EdgeTX-ZIP herunterladen](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Weitere Spiele](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Auf EdgeTX installieren](#install) · [Geschichte](#story) · [Bosskämpfe](#fights) · [Steuerung](#controls) · [Arcade-Integration](#arcade)
-
-![Der Reiher aus Schwarzglas trägt eine leuchtende Sicherung über die verwinkelten Dächer der Stadt](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *In der ganzen Stadt gingen die Lichter aus. Nur ein Schild leuchtete weiter.*
 
-**Bad Reflex** ist ein sonderbares kleines Spiel voller Bosskämpfe für **EdgeTX**-Fernsteuerungen mit Farbdisplay. Du spielst einen roten Funken in einer Stadt, in der die Uhren lügen, die Möbel lauschen und eine Glocke dich auffordert, ihr etwas nachzuspielen.
+Du spielst einen roten Funken in einer Stadt, in der die Uhren lügen, die Möbel lauschen und eine Glocke dich auffordert, ihr etwas nachzuspielen.
 
 Der Reiher aus Schwarzglas stiehlt die letzte Sicherung der Stadt. In das Messing ist eine Zimmernummer geritzt. Sobald du die Sicherung ablegst, tickt sie.
 

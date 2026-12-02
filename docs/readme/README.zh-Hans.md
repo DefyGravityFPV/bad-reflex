@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 语言 · <strong>简体中文</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="黑玻璃苍鹭叼着一根发光的保险丝，飞过错综交叠的屋顶"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">一款在彩屏 EdgeTX 遥控器上玩的古怪小型首领战游戏。</p>
 
 **[下载最新版 EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[更多游戏](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [在 EdgeTX 上安装](#install) · [剧情](#story) · [首领战](#fights) · [遥控器操作](#controls) · [街机集成](#arcade)
-
-![黑玻璃苍鹭叼着一根发光的保险丝，飞过错综交叠的屋顶](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *全城的灯都熄了。只剩一块招牌还亮着。*
 
-**Bad Reflex** 是一款在彩屏 **EdgeTX** 遥控器上玩的古怪小型首领战游戏。你扮演一簇红色火花，穿行在一座连钟表都会骗人、家具会偷听、钟还会要你把刚才的声音再奏一遍的城市里。
+你扮演一簇红色火花，穿行在一座连钟表都会骗人、家具会偷听、钟还会要你把刚才的声音再奏一遍的城市里。
 
 黑玻璃苍鹭偷走了城里最后一根保险丝。黄铜外壳上刻着一个房间号。把保险丝放下，就会听见滴答声。
 

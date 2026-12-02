@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 Lingue · <strong>Italiano</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="L’Airone di Vetro Nero porta un fusibile luminoso sopra i tetti intricati della città"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">Un piccolo e strano gioco incentrato sugli scontri con i boss, per radiocomandi EdgeTX con schermo a colori.</p>
 
 **[Scarica l’ultimo ZIP per EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Altri giochi](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Installa su EdgeTX](#install) · [Storia](#story) · [Scontri con i boss](#fights) · [Comandi del radiocomando](#controls) · [Integrazione nel cabinato](#arcade)
-
-![L’Airone di Vetro Nero porta un fusibile luminoso sopra i tetti intricati della città](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *In città si spensero tutte le luci. Solo un’insegna rimase accesa.*
 
-**Bad Reflex** è un piccolo e strano gioco incentrato sugli scontri con i boss, per radiocomandi **EdgeTX** con schermo a colori. Sei una scintilla rossa in una città dove gli orologi mentono, i mobili ascoltano e una campana può chiederti di ripetere quello che ha appena suonato.
+Sei una scintilla rossa in una città dove gli orologi mentono, i mobili ascoltano e una campana può chiederti di ripetere quello che ha appena suonato.
 
 L’Airone di Vetro Nero ruba l’ultimo fusibile della città. Nell’ottone è inciso il numero di una stanza. Quando lo posi, si mette a ticchettare.
 

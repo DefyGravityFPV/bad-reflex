@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 언어 · <strong>한국어</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="검은 유리 왜가리가 복잡하게 얽힌 도시의 지붕 위로 빛나는 퓨즈를 물고 날아갑니다"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">컬러 화면이 달린 EdgeTX 조종기로 즐기는 작고 기묘한 보스전 게임입니다.</p>
 
 **[EdgeTX용 최신 ZIP 다운로드](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[다른 게임 보기](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [EdgeTX에 설치하기](#install) · [이야기](#story) · [보스전](#fights) · [조종기 조작](#controls) · [아케이드 캐비닛 통합](#arcade)
-
-![검은 유리 왜가리가 복잡하게 얽힌 도시의 지붕 위로 빛나는 퓨즈를 물고 날아갑니다](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *도시의 모든 불이 꺼졌다. 간판 하나만 빛나고 있었다.*
 
-**Bad Reflex**는 컬러 화면이 달린 **EdgeTX** 조종기로 즐기는 작고 기묘한 보스전 게임입니다. 시계는 거짓말을 하고 가구는 엿들으며 종은 방금 울린 음을 따라 연주해 달라고 하는 도시에서, 붉은 불꽃을 조종합니다.
+시계는 거짓말을 하고 가구는 엿들으며 종은 방금 울린 음을 따라 연주해 달라고 하는 도시에서, 붉은 불꽃을 조종합니다.
 
 검은 유리 왜가리가 도시의 마지막 퓨즈를 훔친다. 황동 표면에는 객실 번호가 긁혀 있다. 바닥에 내려놓으면 째깍거린다.
 

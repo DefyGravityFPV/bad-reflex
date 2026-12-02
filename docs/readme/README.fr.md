@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: f4cd39df7057cd6eac46236fdddcf3244551747a7c318091064deee618ad8355 -->
+<!-- Source README.md SHA256: d9af2fe0cec7fe1d44baf622019a169a6f647b2983e74a3213ec8b2020d27166 -->
 
 <details>
 <summary>🌐 Langues · <strong>Français</strong></summary>
@@ -9,13 +9,15 @@
 
 </details>
 
-# Bad Reflex
+<p align="center"><img src="../media/readme-cover.webp" alt="Le Héron de verre noir emporte un fusible lumineux au-dessus des toits enchevêtrés de la ville"></p>
+
+<h1 align="center">Bad Reflex</h1>
+
+<p align="center">Un étrange jeu de boss pour les radios EdgeTX à écran couleur.</p>
 
 **[Télécharger le dernier ZIP pour EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)** &ensp;│&ensp; **[Plus de jeux](https://github.com/DefyGravityFPV/game-portfolio)**
 
 [Installer sur EdgeTX](#install) · [Histoire](#story) · [Combats de boss](#fights) · [Commandes de la radio](#controls) · [Intégration en borne d’arcade](#arcade)
-
-![Le Héron de verre noir emporte un fusible lumineux au-dessus des toits enchevêtrés de la ville](../media/readme-cover.webp)
 
 <a name="install"></a>
 
@@ -34,7 +36,7 @@
 
 *Toutes les lumières de la ville se sont éteintes. Une enseigne brille encore.*
 
-**Bad Reflex** est un étrange jeu de boss pour les radios **EdgeTX** à écran couleur. Vous êtes une étincelle rouge dans une ville où les horloges mentent, où les meubles écoutent et où une cloche peut vous demander de lui rejouer son air.
+Vous êtes une étincelle rouge dans une ville où les horloges mentent, où les meubles écoutent et où une cloche peut vous demander de lui rejouer son air.
 
 Le Héron de verre noir vole le dernier fusible. Un numéro de chambre est gravé dans le laiton. Posez le fusible et il se met à faire tic-tac.
 
