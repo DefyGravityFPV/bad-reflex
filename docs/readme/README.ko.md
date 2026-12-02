@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 9219a9f7c148762187c284a73bb67c87b5f87e0d8fa5d97a7a072a1eee7e4ace -->
+<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,17 +8,49 @@
 
 # Bad Reflex
 
+**[EdgeTX용 최신 ZIP 다운로드](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+
+[EdgeTX에 설치하기](#install) · [조종기 조작](#controls) · [이야기](#story) · [보스전](#fights) · [아케이드 캐비닛 통합](#arcade)
+
+<a name="install"></a>
+
+## EdgeTX에서 플레이하기
+
+1. [`BadReflex-EdgeTX.zip`을 다운로드](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)하고 압축을 푸세요.
+2. 조종기의 SD 카드를 백업하세요. 압축을 푼 **SCRIPTS** 폴더를 SD 카드의 **최상위 폴더**에 복사하세요. 메시지가 표시되면 폴더를 병합하고 복사가 끝나면 카드를 안전하게 꺼내세요.
+3. 조종기에서 게임 전용 모델을 선택하세요. **모델 설정**(**Model Setup**)에서 **내부 RF**(**Internal RF**)와 **외부 RF**(**External RF**)를 모두 **끄기**(**Off**)로 설정하세요.
+4. **SYS → 도구 (Tools) → Bad Reflex**를 열고 **1장 시작**(**Start Chapter 1**)을 선택하세요.
+
+[지원되는 조종기 및 펌웨어](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [EdgeTX 공통 설정 안내](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
+
+<a name="controls"></a>
+
+## 조종기 조작
+
+- **불꽃을 조종하세요.** 조종 스틱을 사용하세요. 모드 2에서는 기본적으로 오른쪽 스틱을 사용합니다.
+- **메뉴를 조작하세요.** 휠을 돌리거나 조종 스틱을 살짝 움직이세요. **Enter**를 누르거나 화면에 표시된 자동 복귀 스위치로 선택할 수 있습니다.
+- **일시 정지하거나 돌아가세요.** **RTN**을 누르세요.
+- **2장과 3장의 음표를 연주하세요.** 해당 스위치를 아래로 끝까지 내려 연주하고 위로 끝까지 올려 다시 사용할 수 있게 하세요. 기본 구성의 TX15에서는 **SA–SD**가 **1–4번 레인**에 해당합니다.
+
+**2장·3장 → 신호 조작 설정**에서 연습할 수 있습니다. 종의 목구멍에서는 음표의 가운데가 판정선에 닿을 때 스위치를 조작하세요. 3장에서는 불꽃을 고리 안으로 이동시킨 뒤 **지금 연주** (**PLAY NOW**)가 표시될 때 스위치를 조작하세요. [조종기의 스위치 배치 확인](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+### 조종기 문제 해결
+
+- **도구 메뉴에 Bad Reflex가 표시되지 않습니다.** SD 카드에 `SCRIPTS/TOOLS/Bad Reflex.lua`가 있는지 확인하세요. 게임에 필요한 파일이 모두 들어 있는 **SCRIPTS** 폴더 전체를 복사하세요.
+- **불꽃이 저절로 움직이거나 다른 스틱에 반응합니다.** **조작 설정**(**Input Setup**)을 여세요. 자체 움직임을 보정하려면 **중앙 보정** (**Calibrate center**), 조종축을 바꾸려면 **조종 X** (**Steer X**)와 **조종 Y** (**Steer Y**)를 사용하세요.
+- **고요의 파수꾼이 RF 문제를 알립니다.** **RTN**을 누르고 **모델 설정**에서 두 RF 모듈을 모두 끈 다음 Bad Reflex를 다시 여세요.
+
+![외부 RF가 켜져 있을 때 고요의 파수꾼이 게임을 막고, 꺼야 할 설정 두 가지를 보여 줍니다](../media/bad-reflex-quiet-warden.png)
+
+<a name="story"></a>
+
+## 마지막 빛
+
 ![검은 유리 왜가리가 복잡하게 얽힌 도시의 지붕 위로 빛나는 퓨즈를 물고 날아갑니다](../media/readme-cover.webp)
 
 *도시의 모든 불이 꺼졌다. 간판 하나만 빛나고 있었다.*
 
 **Bad Reflex**는 컬러 화면이 달린 **EdgeTX** 조종기로 즐기는 작고 기묘한 보스전 게임입니다. 시계는 거짓말을 하고 가구는 엿들으며 종은 방금 울린 음을 따라 연주해 달라고 하는 도시에서, 붉은 불꽃을 조종합니다.
-
-[퓨즈를 쫓아가기](#story) · [공격의 징조 읽기](#fights) · [EdgeTX에서 플레이하기](#install) · [빌드하고 기능을 보태기](#contribute) · [다른 게임 보기](https://github.com/DefyGravityFPV/game-portfolio)
-
-<a name="story"></a>
-
-## 마지막 빛
 
 검은 유리 왜가리가 도시의 마지막 퓨즈를 훔친다. 황동 표면에는 객실 번호가 긁혀 있다. 바닥에 내려놓으면 째깍거린다.
 
@@ -72,37 +104,11 @@
 
 *TX15 시뮬레이터에서 촬영한 플레이 화면입니다.*
 
-### 첫 음 연주하기
+<a name="arcade"></a>
 
-1. 2장과 3장의 **저음 자물쇠**와 **신호 조작 설정**은 스위치 네 개를 확인하는 단계부터 시작합니다.
-2. 번호 순서대로 네 음을 연주하세요. TX15의 **SA**, **SB**, **SC**, **SD**는 **1–4**번 레인에 대응하며 Windows용 Grand Theft Drone의 TX-15 USB 프리셋에서도 같습니다. 스위치를 맨 아래로 내려 음을 내고 맨 위로 올려 다음 음을 준비하세요. 조종기의 **2장·3장 → 신호 조작 설정**(**Signal Controls**)에서는 장을 해금하기 전에도 연습할 수 있습니다. 장을 열 때 **조율 건너뛰기**를 선택하면 바로 다음으로 진행합니다.
-3. 종의 목구멍 연습에서 **보기**(**WATCH**)가 뜨면 연주를 지켜보세요. 자신의 차례에는 음표의 중심이 판정선을 지나는 순간에 해당 레인의 스위치를 조작하세요. 조금 빠르거나 늦어도 성공으로 인정됩니다.
-4. 쉼표가 나오면 조작하지 마세요. 놓쳤다면 같은 악구를 다시 지켜보세요. 첫 악구는 연습입니다.
+## 아케이드 캐비닛 통합
 
-[내 조종기의 조작 방법 확인하기](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-<a name="install"></a>
-
-## EdgeTX에서 플레이하기
-
-1. [`BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases)을 받으세요. 조종기의 SD 카드를 백업한 다음, ZIP 파일의 **SCRIPTS** 폴더를 SD 카드에 복사하세요. 복사가 끝나면 카드를 안전하게 꺼내세요.
-2. 조종기에서 게임용 모델을 선택하세요. **모델 설정**(**Model Setup**)에서 **내부 RF**(**Internal RF**)와 **외부 RF**(**External RF**)를 모두 **끄기**(**Off**)로 설정하세요. [EdgeTX 공통 설정 안내](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
-3. **SYS → 도구 (Tools) → Bad Reflex**를 여세요. **1장 시작**(**Start Chapter 1**) 또는 **1장 계속**(**Resume Chapter 1**)을 선택하세요. **2장·3장**을 열면 각 장을 여는 조건을 확인하거나 열린 장을 플레이할 수 있습니다. 이야기 화면은 자동으로 넘어갑니다.
-
-<details>
-<summary>조종기 및 조작 도움말</summary>
-
-- 조종 스틱이나 휠로 메뉴를 이동하세요. **Enter**를 누르거나 화면에 표시된 자동 복귀 스위치로 선택할 수 있습니다. **RTN**을 누르면 전투가 일시 정지됩니다. 계속하거나 돌아가거나 재도전하려면 화면의 안내를 따르세요.
-- 불꽃이 저절로 움직이면 조종 스틱을 중앙에 놓고 **조작 설정**(**Input Setup**)을 이용하세요.
-- 파수꾼이 진행 기록을 확인할 수 없다면 **초기화 내용 확인**(**Review reset**)을 선택해 어떤 데이터가 지워지는지 살펴보세요. 확인 화면에서 **Enter**를 누르면 초기화됩니다. 검증된 백업이 있으면 **RTN**을 누른 뒤 게임을 다시 열어 복구할 수 있습니다.
-- **도구**(**Tools**)에 게임이 나타나지 않으면 **SCRIPTS** 폴더가 SD 카드의 최상위에 있는지 확인하세요. [지원되는 EdgeTX 조종기](../RADIO_COMPATIBILITY.md)
-- Grand Theft Drone의 업데이트된 아케이드 버전에는 세 장이 모두 들어 있고, 마지막 보스전 위치가 체크포인트로 저장됩니다. Windows에서는 USB로 연결한 조종기를 사용할 수 있습니다. 이전 아케이드 버전에는 1장이 들어 있습니다. [USB 조종기 설정 방법](../RADIO_COMPATIBILITY.md#play-with-a-usb-transmitter-on-windows)
-
-![외부 RF가 켜져 있을 때 고요의 파수꾼이 게임을 막고, 꺼야 할 설정 두 가지를 보여 줍니다](../media/bad-reflex-quiet-warden.png)
-
-</details>
-
-조종기용 단독 실행 버전은 시작할 때 조종기 메뉴의 언어를 따릅니다. 화면의 글은 영어, 스페인어, 프랑스어, 독일어, 브라질 포르투갈어, 이탈리아어, 폴란드어, 러시아어, 우크라이나어, 일본어, 한국어, 중국어 간체, 중국어 번체로 제공됩니다. 조종기 언어를 지원하지 않거나 번역을 불러올 메모리가 부족하면 영어가 사용됩니다. 속삭이는 음성 안내와 아케이드 버전은 영어로 제공됩니다.
+Bad Reflex는 Cabinet API v1을 지원하는 호스트 애플리케이션에서 실행됩니다. 내보낸 파일에는 1장과 2장·3장이 담긴 별도 세그먼트가 포함됩니다. [내보내기 및 통합 안내](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 
@@ -112,4 +118,4 @@
 
 [플레이할 수 있는 첫 변경 만들기](../../CONTRIBUTING.md#one-small-change) · [기여 안내 읽기](../../CONTRIBUTING.md)
 
-Bad Reflex 제작 **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [크레디트](../../NOTICE.md)
+Bad Reflex 제작 **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [크레디트](../../NOTICE.md) · [다른 게임 보기](https://github.com/DefyGravityFPV/game-portfolio)

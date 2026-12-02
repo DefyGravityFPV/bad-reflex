@@ -6,17 +6,49 @@
 
 # Bad Reflex
 
+**[Download the latest EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+
+[Install on EdgeTX](#install) · [Radio controls](#controls) · [Story](#story) · [Boss fights](#fights) · [Arcade Cabinet Integration](#arcade)
+
+<a name="install"></a>
+
+## Play on EdgeTX
+
+1. [Download `BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip) and unzip it.
+2. Back up your radio’s SD card. Copy the extracted **SCRIPTS** folder to the **root** of the card, merge folders if prompted, then eject the card safely.
+3. On the radio, select a dedicated game model with **Internal RF** and **External RF** set to **Off** in **Model Setup**.
+4. Open **SYS → Tools → Bad Reflex** and choose **Start Chapter 1**.
+
+[Supported radios and firmware](docs/RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Shared EdgeTX setup](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
+
+<a name="controls"></a>
+
+## Radio controls
+
+- **Steer the spark.** Use the steering stick. On a Mode 2 radio, it defaults to the right stick.
+- **Use menus.** Turn the wheel or nudge the steering stick. Press **Enter** or use the spring switch shown on screen to select.
+- **Pause or go back.** Press **RTN**.
+- **Play notes in Chapters 2 and 3.** Flip the indicated switch fully down to play and fully up to rearm. On a stock TX15, **SA–SD** play lanes **1–4**.
+
+You can practice under **Chapters 2 + 3 → Signal Controls**. In the Bellmouth, flip when the note’s center reaches the strike line. In Chapter 3, steer into the ring and flip at **PLAY NOW**. [Find the switch bank for your radio](docs/RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+### Radio help
+
+- **Bad Reflex is missing from Tools.** Check for `SCRIPTS/TOOLS/Bad Reflex.lua` on the SD card. Copy the whole **SCRIPTS** folder so the game can find its assets.
+- **The spark drifts or moves with the wrong stick.** Open **Input Setup**. Use **Calibrate center** for drift or **Steer X** and **Steer Y** to change the steering axes.
+- **The Quiet Warden reports an RF problem.** Press **RTN**, turn both RF modules off in **Model Setup**, then reopen Bad Reflex.
+
+![The Quiet Warden blocks play while External RF is on and shows both settings that must be Off](docs/media/bad-reflex-quiet-warden.png)
+
+<a name="story"></a>
+
+## The last light
+
 ![The Black Glass Heron carries a glowing fuse over the city's tangled rooftops](docs/media/readme-cover.webp)
 
 *Every light in town went out. One sign stayed on.*
 
 **Bad Reflex** is a strange little boss game for color **EdgeTX** radios. You play a red spark in a city where the clocks lie, the furniture listens, and a bell can ask you to play it back.
-
-[Follow the fuse](#story) · [Read the tells](#fights) · [Play on EdgeTX](#install) · [Build, extend, and contribute](#contribute) · [More games](https://github.com/DefyGravityFPV/game-portfolio)
-
-<a name="story"></a>
-
-## The last light
 
 The Black Glass Heron steals the city’s last fuse. There’s a room number scratched into the brass. It ticks when you put it down.
 
@@ -70,37 +102,11 @@ Beat all nine bosses in Chapter 1 to unlock Chapter 2. Clear Chapter 2 to unlock
 
 *TX15 simulator captures.*
 
-### Your first notes
+<a name="arcade"></a>
 
-1. The **Undertone Lock** in Chapters 2 and 3 and **Signal Controls** both start with the four switches.
-2. Play the four numbered notes in order. On a TX15, **SA**, **SB**, **SC** and **SD** play lanes **1–4**, including with the TX-15 USB preset in Grand Theft Drone on Windows. Flip each switch fully down to play, then fully up to rearm. Open **Chapters 2 + 3 → Signal Controls** on the radio to practice before unlocking either chapter. On chapter entry, **Skip Tuning** takes you past the lock.
-3. In the Bellmouth’s rehearsal, **WATCH** while it plays. On your turn, flip the switch for the note’s lane when the center of the note crosses the strike line. A slightly early or late flip still counts.
-4. Leave the controls alone during a rest. If you miss, watch the same phrase again. The first phrase is practice.
+## Arcade Cabinet Integration
 
-[Find the controls for your radio](docs/RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-<a name="install"></a>
-
-## Play on EdgeTX
-
-1. Get the [`BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases). Back up your radio’s SD card, then copy the ZIP’s **SCRIPTS** folder to the card. Eject the card safely.
-2. On the radio, choose a game model with **Internal RF** and **External RF** set to **Off** in **Model Setup**. [Shared EdgeTX setup](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
-3. Open **SYS → Tools → Bad Reflex**. Choose **Start Chapter 1** or **Resume Chapter 1**. Open **Chapters 2 + 3** to see what each chapter requires or to play an unlocked chapter. The story cards advance on their own.
-
-<details>
-<summary>Radio and control help</summary>
-
-- Move through menus with the steering stick or wheel. Press **Enter** or use the spring switch shown on-screen to select. **RTN** pauses a fight. Follow the prompt to resume, go back, or retry.
-- If the spark drifts, use **Input Setup** and center the steering stick.
-- If the Warden cannot verify progress, choose **Review reset** to see what will be cleared. Press **Enter** on the review screen to confirm. If a verified backup is available, **RTN** followed by reopening the game offers recovery.
-- If the game is missing from **Tools**, check that the **SCRIPTS** folder is at the root of the SD card. [Supported EdgeTX radios](docs/RADIO_COMPATIBILITY.md)
-- Grand Theft Drone’s updated cabinet supports all three chapters and saves your boss checkpoint. You can use a USB transmitter on Windows. Earlier cabinet builds contain Chapter 1. [USB transmitter setup](docs/RADIO_COMPATIBILITY.md#play-with-a-usb-transmitter-on-windows)
-
-![The Quiet Warden blocks play while External RF is on and shows both settings that must be Off](docs/media/bad-reflex-quiet-warden.png)
-
-</details>
-
-The standalone game follows the radio’s menu language at launch. Its on-screen text is available in English, Spanish, French, German, Brazilian Portuguese, Italian, Polish, Russian, Ukrainian, Japanese, Korean, Simplified Chinese, and Traditional Chinese. It uses English if the radio language is unsupported or there isn’t enough memory to load the translation. Whispered callouts and the arcade cabinet are in English.
+Bad Reflex runs inside a compatible Cabinet API v1 host. The export provides Chapter 1 and a separate segment for Chapters 2 and 3. [Export and integration guide](CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 
@@ -110,4 +116,4 @@ Give the Black Glass Heron a clearer warning before its first wave. Play through
 
 [Try your first playable extension](CONTRIBUTING.md#one-small-change) · [Read the contributor guide](CONTRIBUTING.md)
 
-Bad Reflex by **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](LICENSE) · [Credits](NOTICE.md)
+Bad Reflex by **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](LICENSE) · [Credits](NOTICE.md) · [More games](https://github.com/DefyGravityFPV/game-portfolio)

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 9219a9f7c148762187c284a73bb67c87b5f87e0d8fa5d97a7a072a1eee7e4ace -->
+<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <strong>Português (Brasil)</strong> · <a href="README.pl.md">Polski</a>
@@ -8,17 +8,49 @@
 
 # Bad Reflex
 
+**[Baixar o ZIP mais recente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+
+[Instalar no EdgeTX](#install) · [Comandos do rádio](#controls) · [História](#story) · [Lutas contra chefes](#fights) · [Integração com fliperama](#arcade)
+
+<a name="install"></a>
+
+## Jogue no EdgeTX
+
+1. [Baixe `BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip) e extraia o arquivo.
+2. Faça uma cópia de segurança do cartão SD do rádio. Copie a pasta **SCRIPTS** extraída para a **raiz** do cartão. Se o sistema perguntar, mescle as pastas. Depois, ejete o cartão com segurança.
+3. No rádio, escolha um modelo dedicado ao jogo. Em **Configurar modelo** (**Model Setup**), deixe a **RF interna** (**Internal RF**) e a **RF externa** (**External RF**) em **Desligada** (**Off**).
+4. Abra **SYS → Ferramentas → Bad Reflex** e escolha **Iniciar capítulo 1**.
+
+[Rádios e firmwares compatíveis](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Configuração comum do EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
+
+<a name="controls"></a>
+
+## Comandos do rádio
+
+- **Conduza a faísca.** Use o stick de direção. No modo 2, o padrão é o stick direito.
+- **Navegue pelos menus.** Gire o seletor ou dê um leve toque no stick de direção. Para selecionar, pressione **Enter** ou use a chave com retorno indicada na tela.
+- **Pause ou volte.** Pressione **RTN**.
+- **Toque notas nos capítulos 2 e 3.** Baixe a chave correspondente até o fim para tocar e levante-a até o fim para rearmá-la. Em um TX15 de fábrica, **SA–SD** correspondem às pistas **1–4**.
+
+Você pode praticar em **Capítulos 2 e 3 → Comandos de sinal**. Na Boca do Sino, acione a chave quando o centro da nota chegar à linha de acerto. No capítulo 3, conduza a faísca até o anel e acione a chave quando aparecer **TOQUE JÁ** (**PLAY NOW**). [Veja quais chaves seu rádio usa](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+### Ajuda com o rádio
+
+- **Bad Reflex não aparece em Ferramentas.** Confira se `SCRIPTS/TOOLS/Bad Reflex.lua` está no cartão SD. Copie toda a pasta **SCRIPTS** para o jogo encontrar seus arquivos.
+- **A faísca se move sozinha ou responde ao stick errado.** Abra **Configurar comandos** (**Input Setup**). Use **Calibrar centro** (**Calibrate center**) para corrigir o desvio ou **Direção X** (**Steer X**) e **Direção Y** (**Steer Y**) para mudar os eixos.
+- **O Guardião Silencioso indica um problema de RF.** Pressione **RTN**, desligue os dois módulos de RF em **Configurar modelo** e abra Bad Reflex de novo.
+
+![O Guardião Silencioso bloqueia o jogo quando a RF externa está ligada e mostra as duas opções que precisam estar desligadas](../media/bad-reflex-quiet-warden.png)
+
+<a name="story"></a>
+
+## A última luz
+
 ![A Garça de Vidro Negro carrega um fusível luminoso sobre os telhados emaranhados da cidade](../media/readme-cover.webp)
 
 *Todas as luzes da cidade se apagaram. Só um letreiro ficou aceso.*
 
 **Bad Reflex** é um jogo curto e estranho de batalhas contra chefes, feito para rádios **EdgeTX** com tela colorida. Você é uma faísca vermelha numa cidade onde os relógios mentem, os móveis escutam e um sino pode pedir que você repita o que ele acabou de tocar.
-
-[Siga o fusível](#story) · [Aprenda a ler os sinais](#fights) · [Jogue no EdgeTX](#install) · [Compile, amplie e contribua](#contribute) · [Mais jogos](https://github.com/DefyGravityFPV/game-portfolio)
-
-<a name="story"></a>
-
-## A última luz
 
 A Garça de Vidro Negro rouba o último fusível da cidade. Há um número de quarto gravado no latão. Quando você o põe no chão, ele começa a fazer tique-taque.
 
@@ -72,37 +104,11 @@ Derrote os nove chefes do capítulo 1 para desbloquear o capítulo 2. Termine o 
 
 *Imagens do jogo capturadas no simulador do TX15.*
 
-### Suas primeiras notas
+<a name="arcade"></a>
 
-1. A **Fechadura dos Graves** dos capítulos 2 e 3 e os **Comandos de sinal** começam com a verificação das quatro chaves.
-2. Toque as quatro notas na ordem dos números. No TX15, **SA**, **SB**, **SC** e **SD** correspondem às pistas **1–4**, inclusive com o perfil USB TX-15 do Grand Theft Drone para Windows. Abaixe cada chave até o fim para tocar e suba até o fim para prepará-la de novo. No rádio, abra **Capítulos 2 e 3 → Comandos de sinal** para praticar antes de desbloquear os capítulos. Ao entrar em um capítulo, escolha **Pular afinação** para passar pela fechadura.
-3. No ensaio da Boca do Sino, observe a sequência quando aparecer **OBSERVE**. Na sua vez, acione a chave da faixa da nota quando o centro dela cruzar a linha de acerto. Acionar um pouco antes ou depois também conta.
-4. Durante uma pausa, deixe os comandos parados. Se errar, observe a mesma frase musical de novo. A primeira frase é de treino.
+## Integração com fliperama
 
-[Encontre os comandos do seu rádio](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-<a name="install"></a>
-
-## Jogue no EdgeTX
-
-1. Obtenha o [`BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases). Faça uma cópia de segurança do cartão SD do seu rádio e copie para o cartão a pasta **SCRIPTS** que está no ZIP. Ejete o cartão com segurança.
-2. No rádio, escolha um modelo para jogar. Em **Configurar modelo** (**Model Setup**), deixe a **RF interna** (**Internal RF**) e a **RF externa** (**External RF**) em **Desligada** (**Off**). [Configuração comum do EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
-3. Abra **SYS → Ferramentas → Bad Reflex**. Escolha **Iniciar capítulo 1** ou **Continuar capítulo 1**. Abra **Capítulos 2 e 3** para ver como desbloquear cada capítulo ou jogar um que já esteja liberado. As cenas avançam sozinhas.
-
-<details>
-<summary>Ajuda com o rádio e os comandos</summary>
-
-- Percorra os menus com o stick de direção ou com o seletor giratório. Para selecionar, pressione **Enter** ou use a chave com retorno indicada na tela. **RTN** pausa a luta. Siga a indicação na tela para retomar, voltar ou tentar de novo.
-- Se a faísca se mover sozinha, abra **Configurar comandos** e deixe o stick de direção no centro.
-- Se o Guardião Silencioso não conseguir verificar seu progresso, escolha **CONFERIR REINÍCIO** para ver o que será apagado. Pressione **Enter** na tela de revisão para confirmar. Se houver uma cópia de segurança verificada, pressione **RTN** e reabra o jogo para recuperá-la.
-- Se o jogo não aparecer em **Ferramentas** (**Tools**), confira se a pasta **SCRIPTS** está na raiz do cartão SD. [Radiocontroles EdgeTX compatíveis](../RADIO_COMPATIBILITY.md)
-- O fliperama atualizado de Grand Theft Drone inclui os três capítulos e salva o último chefe alcançado. No Windows, você pode usar um radiocontrole via USB. Versões anteriores do fliperama incluem o capítulo 1. [Como configurar um rádio via USB](../RADIO_COMPATIBILITY.md#play-with-a-usb-transmitter-on-windows)
-
-![O Guardião Silencioso bloqueia o jogo quando a RF externa está ligada e mostra as duas opções que precisam estar desligadas](../media/bad-reflex-quiet-warden.png)
-
-</details>
-
-Ao iniciar, o jogo independente segue o idioma do menu do rádio. Os textos na tela estão disponíveis em inglês, espanhol, francês, alemão, português do Brasil, italiano, polonês, russo, ucraniano, japonês, coreano, chinês simplificado e chinês tradicional. O jogo usa inglês se o idioma do rádio não for compatível ou se não houver memória suficiente para carregar a tradução. Os avisos sussurrados e o fliperama estão em inglês.
+Bad Reflex funciona em um aplicativo anfitrião compatível com Cabinet API v1. A exportação contém o capítulo 1 e um segmento separado para os capítulos 2 e 3. [Guia de exportação e integração](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 
@@ -112,4 +118,4 @@ Dê à Garça de Vidro Negro um aviso mais claro antes da primeira onda de ataqu
 
 [Experimente sua primeira extensão jogável](../../CONTRIBUTING.md#one-small-change) · [Leia o guia para contribuir](../../CONTRIBUTING.md)
 
-Bad Reflex, de **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Créditos](../../NOTICE.md)
+Bad Reflex, de **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Créditos](../../NOTICE.md) · [Mais jogos](https://github.com/DefyGravityFPV/game-portfolio)

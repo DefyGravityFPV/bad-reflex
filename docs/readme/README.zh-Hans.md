@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 9219a9f7c148762187c284a73bb67c87b5f87e0d8fa5d97a7a072a1eee7e4ace -->
+<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,17 +8,49 @@
 
 # Bad Reflex
 
+**[下载最新版 EdgeTX ZIP](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+
+[在 EdgeTX 上安装](#install) · [遥控器操作](#controls) · [剧情](#story) · [首领战](#fights) · [街机集成](#arcade)
+
+<a name="install"></a>
+
+## 在 EdgeTX 上玩
+
+1. [下载 `BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)并解压。
+2. 备份遥控器的 SD 卡。将解压得到的 **SCRIPTS** 文件夹复制到 SD 卡的**根目录**。如果系统提示合并文件夹，请合并。复制完成后安全弹出 SD 卡。
+3. 在遥控器上选择游戏专用模型，在 **模型设置（Model Setup）** 中将 **内部射频（Internal RF）** 和 **外部射频（External RF）** 都设为 **关闭（Off）**。
+4. 打开 **SYS → Tools → Bad Reflex**，选择 **开始第1章（Start Chapter 1）**。
+
+[支持的遥控器和固件](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [通用 EdgeTX 设置指南](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
+
+<a name="controls"></a>
+
+## 遥控器操作
+
+- **操控火花。** 使用控制移动的摇杆。Mode 2 默认使用右摇杆。
+- **操作菜单。** 转动滚轮或轻推摇杆。按 **Enter**，或用屏幕提示的带回弹开关确认。
+- **暂停或返回。** 按 **RTN**。
+- **演奏第 2 章和第 3 章的音符。** 将对应开关向下拨到底以演奏，再拨回最上方，便可再次演奏。出厂配置的 TX15 上，**SA–SD** 对应 **1–4 号轨道**。
+
+可以在 **第2章和第3章 → 信号输入** 中练习。对阵吞时之钟时，在音符中心到达判定线的瞬间拨动开关。第 3 章中，将火花移入圆环，看到 **现在演奏** (**PLAY NOW**) 提示时拨动开关。 [查找遥控器的开关配置](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+### 遥控器故障排查
+
+- **Tools 中找不到 Bad Reflex。** 检查 SD 卡中是否有 `SCRIPTS/TOOLS/Bad Reflex.lua`。请复制整个 **SCRIPTS** 文件夹，这样游戏才能找到所需文件。
+- **火花自行飘动，或由错误的摇杆控制。** 打开 **输入设置（Input Setup）**。用 **校准中点** (**Calibrate center**) 修正漂移，或用 **转向 X 轴** (**Steer X**) 和 **转向 Y 轴** (**Steer Y**) 更改控制轴。
+- **静默守门人提示射频问题。** 按 **RTN**，在**模型设置**中关闭两个射频模块，再重新打开 Bad Reflex。
+
+![外部射频开启时，静默守门人阻止游戏开始，并指明两项都必须关闭的设置](../media/bad-reflex-quiet-warden.png)
+
+<a name="story"></a>
+
+## 最后一束光
+
 ![黑玻璃苍鹭叼着一根发光的保险丝，飞过错综交叠的屋顶](../media/readme-cover.webp)
 
 *全城的灯都熄了。只剩一块招牌还亮着。*
 
 **Bad Reflex** 是一款在彩屏 **EdgeTX** 遥控器上玩的古怪小型首领战游戏。你扮演一簇红色火花，穿行在一座连钟表都会骗人、家具会偷听、钟还会要你把刚才的声音再奏一遍的城市里。
-
-[追踪保险丝](#story) · [看懂攻击预兆](#fights) · [在 EdgeTX 上玩](#install) · [构建、扩展与参与开发](#contribute) · [更多游戏](https://github.com/DefyGravityFPV/game-portfolio)
-
-<a name="story"></a>
-
-## 最后一束光
 
 黑玻璃苍鹭偷走了城里最后一根保险丝。黄铜外壳上刻着一个房间号。把保险丝放下，就会听见滴答声。
 
@@ -72,37 +104,11 @@
 
 *游戏画面录自 TX15 模拟器。*
 
-### 试奏最初几个音
+<a name="arcade"></a>
 
-1. 第 2 章和第 3 章的**低音锁**以及**信号输入**都从检查四个开关开始。
-2. 按编号顺序演奏四个音。在 TX15 上，**SA**、**SB**、**SC**、**SD** 对应 **1–4** 号音轨。Windows 版 Grand Theft Drone 的 TX-15 USB 预设也是如此。把开关向下拨到底来演奏，再向上拨回顶端，为下一次操作做准备。打开遥控器上的 **第 2 章和第 3 章 → 信号输入（Signal Controls）**，就能在解锁前练习。进入章节时，选择**跳过调音**即可继续。
-3. 在吞时之钟的排练里，看到 **观察（WATCH）** 就先看它演奏。轮到你时，在音符中心越过判定线的瞬间拨动该轨道对应的开关。稍早或稍晚拨动也算命中。
-4. 碰到休止符时，什么也别按。错过时机，就再看一遍同一乐句。第一个乐句是练习。
+## 街机集成
 
-[查看适合你的遥控器的操作方式](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-<a name="install"></a>
-
-## 在 EdgeTX 上玩
-
-1. 获取 [`BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases)。先备份遥控器的 SD 卡，再将 ZIP 中的 **SCRIPTS** 文件夹复制到卡上。安全弹出后再取出卡。
-2. 在遥控器上选择用于玩游戏的模型，在 **模型设置（Model Setup）** 中将 **内部射频（Internal RF）** 和 **外部射频（External RF）** 都设为 **关闭（Off）**。[通用 EdgeTX 设置指南](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
-3. 打开 **SYS → Tools → Bad Reflex**，选择 **开始第1章（Start Chapter 1）** 或 **继续第1章（Resume Chapter 1）**。在 **第2章和第3章（Chapters 2 + 3）** 中，可以查看各章解锁条件，也能进入已解锁的章节。剧情画面会自动推进。
-
-<details>
-<summary>遥控器与操作帮助</summary>
-
-- 用控制移动的摇杆或滚轮浏览菜单。按 **Enter**，或用屏幕提示的带回弹开关确认。战斗中按 **RTN** 可暂停。按屏幕提示继续、返回或重试。
-- 如果火花自己飘动，请进入 **输入设置（Input Setup）**，将控制移动的摇杆调回中位。
-- 如果静默守门人无法验证存档进度，选 **查看重置内容（Review reset）**，先确认会清除哪些数据。在确认页按 **Enter** 才会执行重置。如果有通过验证的备份，按 **RTN** 后重新打开游戏，即可选择恢复。
-- 如果 **Tools** 列表里没有游戏，检查 **SCRIPTS** 文件夹是否放在 SD 卡根目录。[支持的 EdgeTX 遥控器](../RADIO_COMPATIBILITY.md)
-- Grand Theft Drone 更新后的街机版支持全部三章，并保存你打到的首领检查点。在 Windows 上可以通过 USB 连接遥控器。较早的街机版包含第 1 章。[USB 遥控器设置](../RADIO_COMPATIBILITY.md#play-with-a-usb-transmitter-on-windows)
-
-![外部射频开启时，静默守门人阻止游戏开始，并指明两项都必须关闭的设置](../media/bad-reflex-quiet-warden.png)
-
-</details>
-
-独立版游戏在启动时读取遥控器的菜单语言。屏幕文字支持英语、西班牙语、法语、德语、巴西葡萄牙语、意大利语、波兰语、俄语、乌克兰语、日语、韩语、简体中文和繁体中文。如果菜单语言不受支持，或内存不足以载入译文，就会显示英语。低语提示和街机版均使用英语。
+Bad Reflex 可以在兼容 Cabinet API v1 的宿主程序中运行。导出内容包含第 1 章，以及供第 2 章和第 3 章使用的独立分段。 [导出和集成指南](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 
@@ -112,4 +118,4 @@
 
 [尝试第一次可玩的改动](../../CONTRIBUTING.md#one-small-change) · [阅读贡献指南](../../CONTRIBUTING.md)
 
-Bad Reflex 由 **DefyGravityFPV / Variable Gravity** 制作。[Free Distribution License 1.0（免费分发许可证）](../../LICENSE) · [制作名单](../../NOTICE.md)
+Bad Reflex 由 **DefyGravityFPV / Variable Gravity** 制作。[Free Distribution License 1.0（免费分发许可证）](../../LICENSE) · [制作名单](../../NOTICE.md) · [更多游戏](https://github.com/DefyGravityFPV/game-portfolio)

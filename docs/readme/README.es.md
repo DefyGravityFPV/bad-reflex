@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 9219a9f7c148762187c284a73bb67c87b5f87e0d8fa5d97a7a072a1eee7e4ace -->
+<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <strong>Español</strong> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,17 +8,49 @@
 
 # Bad Reflex
 
+**[Descargar el ZIP más reciente para EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+
+[Instalar en EdgeTX](#install) · [Controles de la emisora](#controls) · [Historia](#story) · [Combates contra jefes](#fights) · [Integración con recreativas](#arcade)
+
+<a name="install"></a>
+
+## Juega en EdgeTX
+
+1. [Descarga `BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip) y descomprímelo.
+2. Haz una copia de seguridad de la tarjeta SD de la emisora. Copia la carpeta **SCRIPTS** extraída en la **raíz** de la tarjeta. Si te lo pide el sistema, combina las carpetas. Después, expulsa la tarjeta de forma segura.
+3. En la emisora, selecciona un modelo dedicado al juego. Comprueba que la **RF interna** y la **RF externa** estén desactivadas en los **ajustes del modelo** (**Model Setup**).
+4. Abre **SYS → Herramientas → Bad Reflex** y elige **Empezar capítulo 1**.
+
+[Emisoras y firmware compatibles](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Configuración común de EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
+
+<a name="controls"></a>
+
+## Controles de la emisora
+
+- **Dirige la chispa.** Usa la palanca de dirección. En una emisora en modo 2, de forma predeterminada es la palanca derecha.
+- **Usa los menús.** Gira la rueda o mueve un poco la palanca de dirección. Para confirmar, pulsa **Enter** o acciona el interruptor con retorno que indique la pantalla.
+- **Pausa o vuelve atrás.** Pulsa **RTN**.
+- **Toca notas en los capítulos 2 y 3.** Baja hasta el tope el interruptor correspondiente para tocar y vuelve a subirlo hasta el tope para prepararlo. En una TX15 de fábrica, **SA–SD** corresponden a los carriles **1–4**.
+
+Puedes practicar en **Capítulos 2 y 3 → Mandos de señal**. En la Boca de Campana, acciona el interruptor cuando el centro de la nota llegue a la línea de pulsación. En el capítulo 3, lleva la chispa al anillo y acciona el interruptor cuando aparezca **TOCA YA** (**PLAY NOW**). [Consulta qué interruptores usa tu emisora](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+### Ayuda con la emisora
+
+- **Bad Reflex no aparece en Herramientas.** Comprueba que `SCRIPTS/TOOLS/Bad Reflex.lua` esté en la tarjeta SD. Copia la carpeta **SCRIPTS** completa para que el juego encuentre todos sus archivos.
+- **La chispa se mueve sola o responde a la palanca equivocada.** Abre **Configurar mandos** (**Input Setup**). Usa **Calibrar centro** (**Calibrate center**) si se mueve sola, o **Dirección X** (**Steer X**) y **Dirección Y** (**Steer Y**) para cambiar los ejes.
+- **El Guardián Silencioso indica un problema de RF.** Pulsa **RTN**, desactiva ambos módulos de RF en los **ajustes del modelo** y vuelve a abrir Bad Reflex.
+
+![El Guardián bloquea el juego cuando External RF está activado e indica qué dos ajustes deben estar en Off](../media/bad-reflex-quiet-warden.png)
+
+<a name="story"></a>
+
+## La última luz
+
 ![La Garza de Cristal Negro lleva un fusible luminoso sobre los tejados enmarañados de la ciudad](../media/readme-cover.webp)
 
 *Se apagaron todas las luces de la ciudad. Quedó un solo letrero encendido.*
 
 **Bad Reflex** es un extraño juego de jefes para emisoras **EdgeTX** con pantalla a color. Eres una chispa roja en una ciudad donde los relojes mienten, los muebles escuchan y una campana puede pedirte que repitas lo que acaba de tocar.
-
-[Sigue el fusible](#story) · [Lee las señales](#fights) · [Juega en EdgeTX](#install) · [Compila, amplía y contribuye](#contribute) · [Más juegos](https://github.com/DefyGravityFPV/game-portfolio)
-
-<a name="story"></a>
-
-## La última luz
 
 La Garza de Cristal Negro roba el último fusible. Tiene un número de habitación grabado en el latón. Cuando lo dejas en el suelo, hace tictac.
 
@@ -72,37 +104,11 @@ Derrota a los nueve jefes del capítulo 1 para desbloquear el capítulo 2. Compl
 
 *Capturas de la versión en inglés en el simulador de la TX15.*
 
-### Tus primeras notas
+<a name="arcade"></a>
 
-1. La **Cerradura de graves** de los capítulos 2 y 3 y los **Mandos de señal** empiezan con la comprobación de los cuatro interruptores.
-2. Toca las cuatro notas en orden numérico. En la TX15, **SA**, **SB**, **SC** y **SD** corresponden a los carriles **1–4**, también con el perfil USB TX-15 en Grand Theft Drone para Windows. Baja cada interruptor hasta el tope para tocar y vuelve a subirlo hasta el tope para prepararlo. En la emisora, abre **Capítulos 2 y 3 → Mandos de señal** para practicar antes de desbloquear los capítulos. Al entrar en un capítulo, elige **Omitir ajuste** para pasar la cerradura.
-3. Durante el ensayo de la campana, fíjate en el patrón cuando aparezca **OBSERVA**. Cuando sea tu turno, acciona el interruptor del carril de la nota en el momento en que su centro cruce la línea de pulsación. Si lo accionas un poco antes o después, también cuenta.
-4. Deja quietos los controles durante un silencio. Si fallas, vuelve a observar la misma frase. La primera sirve de práctica.
+## Integración con recreativas
 
-[Encuentra los controles de tu emisora](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-<a name="install"></a>
-
-## Juega en EdgeTX
-
-1. Consigue el [`BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases). Haz una copia de seguridad de su tarjeta SD. Copia la carpeta **SCRIPTS** del ZIP a la tarjeta y expúlsala de forma segura.
-2. En la emisora, elige un modelo para el juego. Comprueba en los ajustes del modelo que la **RF interna** y la **RF externa** estén desactivadas. [Configuración común de EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
-3. Abre **SYS → Herramientas → Bad Reflex**. Elige **Empezar capítulo 1** o **Continuar capítulo 1**. Abre **Capítulos 2 y 3** para ver qué exige cada capítulo o para jugar uno que ya hayas desbloqueado. Las escenas avanzan solas.
-
-<details>
-<summary>Ayuda con la emisora y los controles</summary>
-
-- **RTN** pausa el combate. **Enter** lo reanuda. Sigue la indicación en pantalla para volver o reintentar.
-- Recorre los menús con la palanca de dirección o la rueda. Pulsa **Enter** o acciona el interruptor con retorno que indique la pantalla para elegir. Si la chispa se mueve sola, usa **Configurar mandos** con la palanca de dirección centrada.
-- Si el Guardián no puede verificar tu progreso, elige **Revisar borrado** para ver qué se eliminará. Pulsa **Enter** en la siguiente pantalla para confirmar. Si hay una copia verificada, puedes recuperarla pulsando **RTN** y volviendo a abrir el juego.
-- Si el juego no aparece en **Herramientas**, comprueba que la carpeta **SCRIPTS** esté en la raíz de la tarjeta SD. [Emisoras EdgeTX compatibles](../RADIO_COMPATIBILITY.md)
-- La recreativa actualizada de Grand Theft Drone incluye los tres capítulos y guarda el último jefe al que has llegado. En Windows puedes usar una emisora por USB. Las versiones anteriores de la recreativa incluyen el capítulo 1. [Cómo conectar la emisora por USB](../RADIO_COMPATIBILITY.md#play-with-a-usb-transmitter-on-windows)
-
-![El Guardián bloquea el juego cuando External RF está activado e indica qué dos ajustes deben estar en Off](../media/bad-reflex-quiet-warden.png)
-
-</details>
-
-Al iniciarse, el juego para emisoras usa el idioma de los menús de la emisora. Los textos en pantalla están disponibles en inglés, español, francés, alemán, portugués de Brasil, italiano, polaco, ruso, ucraniano, japonés, coreano, chino simplificado y chino tradicional. El juego usa el inglés si el idioma de la emisora no está disponible o si no hay suficiente memoria para cargar la traducción. Los avisos susurrados y la versión para máquina recreativa están en inglés.
+Bad Reflex funciona en una aplicación anfitriona compatible con Cabinet API v1. La exportación contiene el capítulo 1 y un segmento aparte para los capítulos 2 y 3. [Guía de exportación e integración](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 
@@ -112,4 +118,4 @@ Dale a la Garza de Cristal Negro un aviso más claro antes de su primera oleada.
 
 [Prueba tu primera ampliación jugable](../../CONTRIBUTING.md#one-small-change) · [Consulta la guía para contribuir](../../CONTRIBUTING.md)
 
-Bad Reflex, de **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Créditos](../../NOTICE.md)
+Bad Reflex, de **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Créditos](../../NOTICE.md) · [Más juegos](https://github.com/DefyGravityFPV/game-portfolio)

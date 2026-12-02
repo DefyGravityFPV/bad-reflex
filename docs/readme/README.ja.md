@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 9219a9f7c148762187c284a73bb67c87b5f87e0d8fa5d97a7a072a1eee7e4ace -->
+<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,17 +8,49 @@
 
 # Bad Reflex
 
+**[EdgeTX 用の最新版 ZIP をダウンロード](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+
+[EdgeTX にインストール](#install) · [送信機の操作](#controls) · [ストーリー](#story) · [ボス戦](#fights) · [アーケード筐体への組み込み](#arcade)
+
+<a name="install"></a>
+
+## EdgeTXで遊ぶ
+
+1. [`BadReflex-EdgeTX.zip` をダウンロード](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)して解凍します。
+2. 送信機の SD カードをバックアップします。解凍した **SCRIPTS** フォルダーを SD カードの**ルート**にコピーします。確認が表示されたらフォルダーを統合し、コピー後はカードを安全に取り外してください。
+3. 送信機でゲーム専用のモデルを選び、**モデル設定（Model Setup）**で**内部 RF（Internal RF）**と**外部 RF（External RF）**を両方 **Off** にします。
+4. **SYS → Tools → Bad Reflex** を開き、**第1章を始める（Start Chapter 1）**を選びます。
+
+[対応する送信機とファームウェア](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [共通のEdgeTX設定ガイド](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
+
+<a name="controls"></a>
+
+## 送信機の操作
+
+- **火花を動かす。** 移動用スティックを使います。モード 2 では標準で右スティックです。
+- **メニューを操作する。** ホイールを回すか、移動用スティックを軽く倒します。決定は **Enter** または画面で案内されるスプリング式スイッチです。
+- **一時停止する、または戻る。** **RTN** を押します。
+- **第2章・第3章で音符を鳴らす。** 対応するスイッチを一番下まで倒すと鳴り、一番上まで戻すと次に鳴らせます。標準構成の TX15 では、**SA–SD** がレーン **1–4** に対応します。
+
+**第2章・第3章 → 合図操作の設定**で練習できます。鐘の喉では、音符の中心が判定ラインに達した瞬間にスイッチを操作します。第3章では火花をリングに入れ、**今だ** (**PLAY NOW**) の合図で操作します。 [送信機のスイッチ割り当てを確認](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+### 送信機のトラブル対処
+
+- **Tools に Bad Reflex が表示されない。** SD カードに `SCRIPTS/TOOLS/Bad Reflex.lua` があるか確認してください。ゲームに必要なファイルをそろえるには、**SCRIPTS** フォルダーごとコピーします。
+- **火花が勝手に動く、または別のスティックに反応する。** **操作設定（Input Setup）**を開きます。勝手に動く場合は **中央を調整** (**Calibrate center**)、軸を変える場合は **移動 X** (**Steer X**) と **移動 Y** (**Steer Y**) を使います。
+- **静寂の番人が RF の問題を知らせる。** **RTN** を押し、**モデル設定**で RF モジュールを両方ともオフにしてから Bad Reflex を開き直します。
+
+![外部RFがオンの間、静寂の番人がプレイを止め、オフにする必要がある二つの設定を表示する](../media/bad-reflex-quiet-warden.png)
+
+<a name="story"></a>
+
+## 最後の明かり
+
 ![黒ガラスのサギが入り組んだ街の屋根の上を、光るヒューズをくわえて飛ぶ](../media/readme-cover.webp)
 
 *街じゅうの明かりが消えた。看板ひとつだけが、まだ光っていた。*
 
 **Bad Reflex** は、カラー画面を備えた **EdgeTX** 送信機で遊ぶ、ちょっと奇妙なボス戦ゲーム。時計はうそをつき、家具は聞き耳を立て、鐘は鳴らした音を返せとせがむ。そんな街を、小さな赤い火花になって進みます。
-
-[ヒューズを追う](#story) · [攻撃の前兆を読む](#fights) · [EdgeTXで遊ぶ](#install) · [ビルド・拡張・開発への参加](#contribute) · [ほかのゲーム](https://github.com/DefyGravityFPV/game-portfolio)
-
-<a name="story"></a>
-
-## 最後の明かり
 
 黒ガラスのサギが、街に残った最後のヒューズを盗んだ。真鍮の表面には部屋番号が刻まれている。置くと、カチ、カチと音がする。
 
@@ -72,37 +104,11 @@
 
 *TX15シミュレーターで撮影したプレイ画面。*
 
-### 最初の音を鳴らす
+<a name="arcade"></a>
 
-1. 第2章と第3章の **低音の錠** と **合図操作の設定** は、4つのスイッチの確認から始まります。
-2. 次に、番号順に4つの音を鳴らします。TX15では **SA**、**SB**、**SC**、**SD** がレーン **1〜4** に対応します。Windows版Grand Theft DroneのTX-15 USBプリセットでも同じです。各スイッチを一番下まで倒して音を鳴らし、一番上に戻して次の音に備えます。送信機の **第2章・第3章 → 合図操作の設定（Signal Controls）** なら解放前から練習できます。章の開始時に **調律をスキップ** を選ぶと先へ進めます。
-3. 鐘の喉の練習で **見る（WATCH）** と出たら、演奏を見ます。自分の番になったら、音符の中心が判定ラインを通過するタイミングで、そのレーンのスイッチを操作します。多少早くても遅くても成功になります。
-4. 休符では操作しません。間違えたら、同じフレーズをもう一度見ます。最初のフレーズは練習です。
+## アーケード筐体への組み込み
 
-[お使いの送信機に合う操作を確認する](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-<a name="install"></a>
-
-## EdgeTXで遊ぶ
-
-1. [`BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases)を入手します。送信機のSDカードをバックアップし、ZIP内の **SCRIPTS** フォルダーをカードにコピーします。カードは安全な取り外し操作をしてから抜いてください。
-2. 送信機でゲーム用のモデルを選び、**モデル設定（Model Setup）**で**内部RF（Internal RF）**と**外部RF（External RF）**を両方 **Off** にします。[共通のEdgeTX設定ガイド](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
-3. **SYS → Tools → Bad Reflex** を開きます。**第1章を始める（Start Chapter 1）**か**第1章を再開（Resume Chapter 1）**を選びます。**第2章・第3章（Chapters 2 + 3）**では、各章の解放条件を確認したり、解放済みの章を遊んだりできます。物語の画面は自動で切り替わります。
-
-<details>
-<summary>送信機と操作のヘルプ</summary>
-
-- メニューは、移動に使うスティックかホイールで操作します。決定は **Enter** または画面で案内されるスプリング式スイッチです。戦闘中に **RTN** を押すと一時停止します。再開、戻る、再挑戦は画面の案内に従ってください。
-- 火花が勝手に動く場合は、**操作設定（Input Setup）**で移動用スティックの中央位置を設定してください。
-- 静寂の番人が進行状況を確認できない場合は、**リセット内容を確認（Review reset）**を選び、どのデータが消えるか確認してください。確認画面で **Enter** を押すと確定します。検証済みのバックアップがあれば、**RTN** を押してゲームを開き直すと復元できます。
-- **Tools** にゲームが表示されない場合は、SDカードの最上位に **SCRIPTS** フォルダーがあるか確認してください。[対応するEdgeTX送信機](../RADIO_COMPATIBILITY.md)
-- Grand Theft Droneの更新版アーケード筐体では全3章を遊べ、到達したボスのチェックポイントが保存されます。WindowsではUSB接続の送信機が使えます。以前の筐体版で遊べるのは第1章です。[USB送信機の設定](../RADIO_COMPATIBILITY.md#play-with-a-usb-transmitter-on-windows)
-
-![外部RFがオンの間、静寂の番人がプレイを止め、オフにする必要がある二つの設定を表示する](../media/bad-reflex-quiet-warden.png)
-
-</details>
-
-単体版は起動時に送信機のメニュー言語に合わせます。画面に表示できる言語は、英語、スペイン語、フランス語、ドイツ語、ブラジルポルトガル語、イタリア語、ポーランド語、ロシア語、ウクライナ語、日本語、韓国語、中国語（簡体字）、中国語（繁体字）です。送信機の言語が未対応の場合や、翻訳の読み込みに必要なメモリーが足りない場合は、英語で表示されます。ささやき声の合図とアーケード筐体版は英語です。
+Bad Reflex は Cabinet API v1 対応のホストアプリケーションで動作します。エクスポートには第1章と、第2章・第3章をまとめた別セグメントが含まれます。 [エクスポートと組み込みのガイド](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 
@@ -112,4 +118,4 @@
 
 [はじめてのゲーム改造を試す](../../CONTRIBUTING.md#one-small-change) · [開発参加ガイドを読む](../../CONTRIBUTING.md)
 
-Bad Reflex 制作 **DefyGravityFPV / Variable Gravity**。[Free Distribution License 1.0（無償配布ライセンス）](../../LICENSE) · [クレジット](../../NOTICE.md)
+Bad Reflex 制作 **DefyGravityFPV / Variable Gravity**。[Free Distribution License 1.0（無償配布ライセンス）](../../LICENSE) · [クレジット](../../NOTICE.md) · [ほかのゲーム](https://github.com/DefyGravityFPV/game-portfolio)

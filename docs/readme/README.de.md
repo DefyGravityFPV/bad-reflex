@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 9219a9f7c148762187c284a73bb67c87b5f87e0d8fa5d97a7a072a1eee7e4ace -->
+<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <strong>Deutsch</strong> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.pl.md">Polski</a>
@@ -8,17 +8,49 @@
 
 # Bad Reflex
 
+**[Neueste EdgeTX-ZIP herunterladen](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+
+[Auf EdgeTX installieren](#install) · [Steuerung](#controls) · [Geschichte](#story) · [Bosskämpfe](#fights) · [Arcade-Integration](#arcade)
+
+<a name="install"></a>
+
+## Auf EdgeTX spielen
+
+1. [Lade `BadReflex-EdgeTX.zip` herunter](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip) und entpacke die Datei.
+2. Sichere die SD-Karte deiner Fernsteuerung. Kopiere den entpackten Ordner **SCRIPTS** direkt ins **Stammverzeichnis** der Karte. Führe vorhandene Ordner zusammen, wenn du danach gefragt wirst. Wirf die Karte anschließend sicher aus.
+3. Wähle auf deiner Fernsteuerung ein eigenes Modell für das Spiel. Stelle in den **Modelleinstellungen** (**Model Setup**) die **interne HF** (**Internal RF**) und die **externe HF** (**External RF**) auf **Aus** (**Off**).
+4. Öffne **SYS → Tools → Bad Reflex** und wähle **Kapitel 1 spielen**.
+
+[Unterstützte Fernsteuerungen und Firmware](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Allgemeine EdgeTX-Einrichtung](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
+
+<a name="controls"></a>
+
+## Steuerung
+
+- **Lenke den Funken.** Verwende den Steuerknüppel. Bei einer Fernsteuerung im Modus 2 ist das standardmäßig der rechte Knüppel.
+- **Bediene die Menüs.** Verwende das Drehrad oder lenke den Steuerknüppel leicht aus. Bestätige mit **Enter** oder dem angezeigten Federschalter.
+- **Pausiere oder gehe zurück.** Drücke **RTN**.
+- **Spiele Noten in Kapitel 2 und 3.** Lege den entsprechenden Schalter zum Spielen ganz nach unten und dann ganz nach oben, um ihn wieder zu aktivieren. Bei einer serienmäßigen TX15 entsprechen **SA–SD** den Spuren **1–4**.
+
+Unter **Kapitel 2 und 3 → Signalsteuerung** kannst du üben. Beim Glockenmaul betätigst du den Schalter, wenn die Mitte der Note die Trefferlinie erreicht. Steuere in Kapitel 3 in den Ring und betätige den Schalter bei **JETZT** (**PLAY NOW**). [Schalterbelegung deiner Fernsteuerung](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+### Hilfe zur Fernsteuerung
+
+- **Bad Reflex fehlt unter Tools.** Prüfe, ob `SCRIPTS/TOOLS/Bad Reflex.lua` auf der SD-Karte vorhanden ist. Kopiere den gesamten Ordner **SCRIPTS**, damit das Spiel seine Dateien findet.
+- **Der Funke driftet oder reagiert auf den falschen Knüppel.** Öffne **Steuerung** (**Input Setup**). Wähle bei Drift **Mitte kalibrieren** (**Calibrate center**) oder ändere die Steuerachsen unter **Steuerung X** (**Steer X**) und **Steuerung Y** (**Steer Y**).
+- **Der Stille Wächter meldet ein HF-Problem.** Drücke **RTN**, schalte beide HF-Module in den **Modelleinstellungen** aus und öffne Bad Reflex erneut.
+
+![Der Stille Wächter sperrt das Spiel bei eingeschalteter externer HF und zeigt, welche beiden Einstellungen auf Aus stehen müssen](../media/bad-reflex-quiet-warden.png)
+
+<a name="story"></a>
+
+## Das letzte Licht
+
 ![Der Reiher aus Schwarzglas trägt eine leuchtende Sicherung über die verwinkelten Dächer der Stadt](../media/readme-cover.webp)
 
 *In der ganzen Stadt gingen die Lichter aus. Nur ein Schild leuchtete weiter.*
 
 **Bad Reflex** ist ein sonderbares kleines Spiel voller Bosskämpfe für **EdgeTX**-Fernsteuerungen mit Farbdisplay. Du spielst einen roten Funken in einer Stadt, in der die Uhren lügen, die Möbel lauschen und eine Glocke dich auffordert, ihr etwas nachzuspielen.
-
-[Folge der Sicherung](#story) · [Erkenne die Warnzeichen](#fights) · [Auf EdgeTX spielen](#install) · [Bauen, erweitern und beitragen](#contribute) · [Weitere Spiele](https://github.com/DefyGravityFPV/game-portfolio)
-
-<a name="story"></a>
-
-## Das letzte Licht
 
 Der Reiher aus Schwarzglas stiehlt die letzte Sicherung der Stadt. In das Messing ist eine Zimmernummer geritzt. Sobald du die Sicherung ablegst, tickt sie.
 
@@ -72,37 +104,11 @@ Besiege alle neun Bosse in Kapitel 1, um Kapitel 2 freizuschalten. Schließe Kap
 
 *Spielaufnahmen aus dem TX15-Simulator.*
 
-### Deine ersten Töne
+<a name="arcade"></a>
 
-1. Das **Unterton-Schloss** beginnt in Kapitel 2 und 3 mit den vier Schaltern. Dasselbe gilt für die **Signalsteuerung**.
-2. Spiele die vier Noten in der Reihenfolge ihrer Nummern. Auf der TX15 spielen **SA**, **SB**, **SC** und **SD** die Spuren **1–4**, auch mit dem TX-15-USB-Profil in Grand Theft Drone unter Windows. Lege jeden Schalter zum Spielen ganz nach unten und danach ganz nach oben. Unter **Kapitel 2 und 3 → Signalsteuerung** kannst du vor der Freischaltung üben. Beim Kapitelstart kommst du mit **Abstimmung überspringen** direkt am Schloss vorbei.
-3. Bei der Probe mit dem Glockenmaul steht **BEOBACHTE** auf dem Display, während es vorspielt. Wenn du dran bist, betätige den Schalter für die Spur der Note, sobald ihre Mitte die Trefferlinie kreuzt. Ein etwas zu frühes oder zu spätes Schalten zählt ebenfalls.
-4. Lass die Bedienelemente während einer Pause in Ruhe. Wenn du einen Ton verpasst, schau dir dieselbe Tonfolge noch einmal an. Die erste Tonfolge ist zum Üben da.
+## Arcade-Integration
 
-[Die Steuerung für deine Fernsteuerung finden](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-<a name="install"></a>
-
-## Auf EdgeTX spielen
-
-1. Hol dir die [`BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases). Sichere die SD-Karte deiner Fernsteuerung und kopiere den Ordner **SCRIPTS** aus der ZIP-Datei auf die Karte. Wirf die Karte anschließend sicher aus.
-2. Wähle auf deiner Fernsteuerung ein Spielmodell. Stelle in den **Modelleinstellungen** (**Model Setup**) die **interne HF** (**Internal RF**) und die **externe HF** (**External RF**) auf **Aus** (**Off**). [Allgemeine EdgeTX-Einrichtung](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
-3. Öffne **SYS → Tools → Bad Reflex**. Wähle **Kapitel 1 spielen** oder **Kapitel 1 fortsetzen**. Unter **Kapitel 2 und 3** siehst du, wie du die Kapitel freischaltest, und kannst freigeschaltete Kapitel spielen. Die Szenen wechseln automatisch.
-
-<details>
-<summary>Hilfe zu Fernsteuerung und Bedienung</summary>
-
-- Navigiere mit dem Steuerknüppel oder Drehrad durch die Menüs. Bestätige mit **Enter** oder dem angezeigten Federschalter. **RTN** pausiert den Kampf. Folge der Anzeige, um fortzusetzen, zurückzugehen oder den Kampf zu wiederholen.
-- Wenn der Funke von selbst abdriftet, öffne **Steuerung** und bring den Steuerknüppel in die Mitte.
-- Kann der Stille Wächter deinen Spielstand nicht prüfen, wähle **RESET PRÜFEN**, um zu sehen, was gelöscht würde. Drücke auf der folgenden Seite **Enter**, um zu bestätigen. Ist eine geprüfte Sicherung vorhanden, kannst du sie wiederherstellen, indem du **RTN** drückst und das Spiel erneut öffnest.
-- Fehlt das Spiel unter **Tools**, prüfe, ob der Ordner **SCRIPTS** direkt im Stammverzeichnis der SD-Karte liegt. [Unterstützte EdgeTX-Fernsteuerungen](../RADIO_COMPATIBILITY.md)
-- Der aktualisierte Arcade-Automat in Grand Theft Drone enthält alle drei Kapitel und speichert, welchen Boss du zuletzt erreicht hast. Unter Windows kannst du eine USB-Fernsteuerung verwenden. Ältere Automatenversionen enthalten Kapitel 1. [USB-Fernsteuerung einrichten](../RADIO_COMPATIBILITY.md#play-with-a-usb-transmitter-on-windows)
-
-![Der Stille Wächter sperrt das Spiel bei eingeschalteter externer HF und zeigt, welche beiden Einstellungen auf Aus stehen müssen](../media/bad-reflex-quiet-warden.png)
-
-</details>
-
-Das eigenständige Spiel übernimmt beim Start die Menüsprache der Fernsteuerung. Die Bildschirmtexte gibt es auf Englisch, Spanisch, Französisch, Deutsch, brasilianischem Portugiesisch, Italienisch, Polnisch, Russisch, Ukrainisch, Japanisch, Koreanisch, Chinesisch in Kurzzeichen und Chinesisch in Langzeichen. Wenn die eingestellte Sprache nicht unterstützt wird oder nicht genug Speicher für die Übersetzung vorhanden ist, verwendet das Spiel Englisch. Die geflüsterten Zurufe und der Arcade-Automat sind auf Englisch.
+Bad Reflex läuft in einer kompatiblen Host-Anwendung mit Cabinet API v1. Der Export enthält Kapitel 1 und ein separates Segment für Kapitel 2 und 3. [Anleitung für Export und Integration](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 
@@ -112,4 +118,4 @@ Gib dem Reiher aus Schwarzglas vor seiner ersten Angriffswelle ein deutlicheres 
 
 [Probiere deine erste spielbare Erweiterung aus](../../CONTRIBUTING.md#one-small-change) · [Lies den Leitfaden für Mitwirkende](../../CONTRIBUTING.md)
 
-Bad Reflex von **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Mitwirkende und Hinweise](../../NOTICE.md)
+Bad Reflex von **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Mitwirkende und Hinweise](../../NOTICE.md) · [Weitere Spiele](https://github.com/DefyGravityFPV/game-portfolio)

@@ -1,4 +1,4 @@
-<!-- Source README.md SHA256: 9219a9f7c148762187c284a73bb67c87b5f87e0d8fa5d97a7a072a1eee7e4ace -->
+<!-- Source README.md SHA256: 6edede6698b350ded23b33f6737f30757d38ff1ec82be7978b9e21c556302b7a -->
 
 <p align="center">
   <a href="../../README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <strong>Polski</strong>
@@ -8,17 +8,49 @@
 
 # Bad Reflex
 
+**[Pobierz najnowsze archiwum ZIP dla EdgeTX](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip)**
+
+[Zainstaluj na EdgeTX](#install) · [Sterowanie z aparatury](#controls) · [Fabuła](#story) · [Walki z bossami](#fights) · [Integracja z automatem](#arcade)
+
+<a name="install"></a>
+
+## Graj na EdgeTX
+
+1. [Pobierz `BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases/latest/download/BadReflex-EdgeTX.zip) i rozpakuj archiwum.
+2. Zrób kopię zapasową karty SD aparatury. Skopiuj rozpakowany folder **SCRIPTS** do **katalogu głównego** karty. Jeśli pojawi się pytanie, scal foldery. Bezpiecznie wysuń kartę.
+3. Na aparaturze wybierz osobny model do gry. W **Ustawieniach modelu** (**Model Setup**) ustaw **Internal RF** i **External RF** na **Off**.
+4. Otwórz **SYS → Narzędzia (Tools) → Bad Reflex** i wybierz **Rozpocznij rozdział 1** (**Start Chapter 1**).
+
+[Obsługiwane aparatury i wersje oprogramowania](../RADIO_COMPATIBILITY.md#firmware-floors-and-stock-confirm-controls) · [Wspólna instrukcja konfiguracji EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
+
+<a name="controls"></a>
+
+## Sterowanie z aparatury
+
+- **Steruj iskrą.** Użyj drążka kierunku. W trybie 2 domyślnie jest to prawy drążek.
+- **Obsługuj menu.** Obracaj pokrętłem lub lekko wychylaj drążek kierunku. Zatwierdzaj przyciskiem **Enter** lub przełącznikiem samopowrotnym wskazanym na ekranie.
+- **Wstrzymaj grę lub wróć.** Naciśnij **RTN**.
+- **Graj nuty w rozdziałach 2 i 3.** Przestaw właściwy przełącznik do końca w dół, aby zagrać, a potem do końca w górę, aby zagrać ponownie. W fabrycznej TX15 przełączniki **SA–SD** odpowiadają torom **1–4**.
+
+Możesz ćwiczyć w menu **Rozdziały 2 i 3 → Sterowanie sygnałami**. Przy Paszczy Dzwonu przestaw przełącznik, gdy środek nuty dotrze do linii trafienia. W rozdziale 3 wprowadź iskrę do pierścienia i przestaw przełącznik przy sygnale **ZAGRAJ** (**PLAY NOW**). [Sprawdź przełączniki swojej aparatury](../RADIO_COMPATIBILITY.md#four-signal-lanes)
+
+### Pomoc z aparaturą
+
+- **Bad Reflex nie pojawia się w Narzędziach.** Sprawdź, czy na karcie SD jest plik `SCRIPTS/TOOLS/Bad Reflex.lua`. Skopiuj cały folder **SCRIPTS**, żeby gra znalazła wszystkie potrzebne pliki.
+- **Iskra przesuwa się sama lub reaguje na niewłaściwy drążek.** Otwórz **Ustaw sterowanie** (**Input Setup**). Aby skorygować przesuwanie, użyj **Kalibruj środek** (**Calibrate center**). Aby zmienić osie, wybierz **Sterowanie X** (**Steer X**) i **Sterowanie Y** (**Steer Y**).
+- **Milczący Strażnik zgłasza problem z RF.** Naciśnij **RTN**, wyłącz oba moduły RF w **Ustawieniach modelu** i otwórz Bad Reflex ponownie.
+
+![Milczący Strażnik blokuje grę, gdy External RF jest włączone, i wskazuje obie opcje, które należy ustawić na Off](../media/bad-reflex-quiet-warden.png)
+
+<a name="story"></a>
+
+## Ostatnie światło
+
 ![Czapla z czarnego szkła niesie świecący bezpiecznik nad plątaniną miejskich dachów](../media/readme-cover.webp)
 
 *W mieście zgasły wszystkie światła. Tylko jeden szyld nadal świecił.*
 
 **Bad Reflex** to osobliwa gra o starciach z bossami na aparatury **EdgeTX** z kolorowym ekranem. Sterujesz czerwoną iskrą w mieście, w którym zegary kłamią, meble podsłuchują, a dzwon może poprosić, żeby zagrać to, co właśnie wybił.
-
-[Rusz tropem bezpiecznika](#story) · [Rozpoznaj sygnały](#fights) · [Graj na EdgeTX](#install) · [Zbuduj, rozbuduj i dołącz do projektu](#contribute) · [Więcej gier](https://github.com/DefyGravityFPV/game-portfolio)
-
-<a name="story"></a>
-
-## Ostatnie światło
 
 Czapla z czarnego szkła kradnie ostatni bezpiecznik w mieście. W mosiądzu wydrapano numer pokoju. Gdy odkładasz bezpiecznik, zaczyna tykać.
 
@@ -72,37 +104,11 @@ Pokonaj wszystkich dziewięciu bossów w rozdziale 1, żeby odblokować rozdzia�
 
 *Zrzuty rozgrywki z symulatora TX15.*
 
-### Pierwsze nuty
+<a name="arcade"></a>
 
-1. W rozdziałach 2 i 3 **Zamek niskich tonów** zaczyna się od sprawdzenia czterech przełączników, tak samo jak **Sterowanie sygnałami**.
-2. Zagraj cztery nuty w kolejności numerów. W TX15 przełączniki **SA**, **SB**, **SC** i **SD** odpowiadają torom **1–4**, także z profilem USB TX-15 w Grand Theft Drone na Windowsie. Przestaw każdy przełącznik do oporu w dół, by zagrać, i z powrotem do oporu w górę. Na nadajniku możesz ćwiczyć przed odblokowaniem rozdziałów w menu **Rozdziały 2 i 3 → Sterowanie sygnałami** (**Signal Controls**). Otwierając rozdział, wybierz **Pomiń strojenie**, by przejść dalej.
-3. Podczas próby z Paszczą Dzwonu patrz, jak gra, gdy pojawi się napis **PATRZ** (**WATCH**). Gdy nadejdzie twoja kolej, przestaw przełącznik danego toru, kiedy środek nuty przecina linię trafienia. Ruch wykonany trochę za wcześnie lub za późno również się liczy.
-4. W czasie pauzy muzycznej nie ruszaj sterowaniem. Jeśli się pomylisz, ponownie obejrzyj tę samą frazę. Pierwsza fraza służy do ćwiczeń.
+## Integracja z automatem
 
-[Znajdź instrukcję sterowania dla swojej aparatury](../RADIO_COMPATIBILITY.md#four-signal-lanes)
-
-<a name="install"></a>
-
-## Graj na EdgeTX
-
-1. Pobierz [`BadReflex-EdgeTX.zip`](https://github.com/DefyGravityFPV/bad-reflex/releases). Zrób kopię zapasową karty SD aparatury i skopiuj na nią folder **SCRIPTS** z archiwum. Wysuń kartę w bezpieczny sposób.
-2. Na aparaturze wybierz osobny model do gry. W **Ustawieniach modelu** (**Model Setup**) wyłącz **Internal RF** i **External RF**, ustawiając obie opcje na **Off**. [Wspólna instrukcja konfiguracji EdgeTX](https://github.com/DefyGravityFPV/game-portfolio/blob/main/edgetx/README.md)
-3. Otwórz **SYS → Narzędzia (Tools) → Bad Reflex**. Wybierz **Rozpocznij rozdział 1** (**Start Chapter 1**) albo **Wznów rozdział 1** (**Resume Chapter 1**). W menu **Rozdziały 2 i 3** sprawdzisz warunki odblokowania i uruchomisz dostępne rozdziały. Plansze fabularne zmieniają się same.
-
-<details>
-<summary>Pomoc z aparaturą i sterowaniem</summary>
-
-- Poruszaj się po menu drążkiem kierunku lub pokrętłem. Zatwierdzaj przyciskiem **Enter** lub przełącznikiem samopowrotnym wskazanym na ekranie. **RTN** wstrzymuje walkę. Wskazówki na ekranie podpowiedzą, jak wznowić, wrócić albo spróbować ponownie.
-- Jeśli iskra sama się przesuwa, ustaw drążek kierunku na środku i wybierz **Ustaw sterowanie** (**Input Setup**).
-- Gdy Strażnik nie może zweryfikować zapisu postępów, wybierz **SPRAWDŹ RESET** (**Review reset**), żeby zobaczyć, co zostanie usunięte. Potwierdź przyciskiem **Enter** na następnym ekranie. Jeśli istnieje zweryfikowana kopia zapasowa, naciśnij **RTN** i otwórz grę ponownie, żeby uzyskać opcję odzyskania danych.
-- Jeśli gra nie pojawia się w **Narzędziach** (**Tools**), sprawdź, czy folder **SCRIPTS** znajduje się w katalogu głównym karty SD. [Obsługiwane aparatury EdgeTX](../RADIO_COMPATIBILITY.md)
-- Zaktualizowany automat w Grand Theft Drone obejmuje wszystkie trzy rozdziały i zapisuje punkt kontrolny przed starciem z bossem. W systemie Windows możesz grać aparaturą podłączoną przez USB. Starsze wersje automatu zawierają rozdział 1. [Konfiguracja aparatury przez USB](../RADIO_COMPATIBILITY.md#play-with-a-usb-transmitter-on-windows)
-
-![Milczący Strażnik blokuje grę, gdy External RF jest włączone, i wskazuje obie opcje, które należy ustawić na Off](../media/bad-reflex-quiet-warden.png)
-
-</details>
-
-Wersja na aparaturę przy uruchomieniu wybiera język jej menu. Tekst na ekranie jest dostępny po angielsku, hiszpańsku, francusku, niemiecku, portugalsku (odmiana brazylijska), włosku, polsku, rosyjsku, ukraińsku, japońsku, koreańsku oraz po chińsku w zapisie uproszczonym i tradycyjnym. Gra korzysta z języka angielskiego, jeśli język aparatury nie jest obsługiwany albo brakuje pamięci na wczytanie tłumaczenia. Szeptane komunikaty i wersja na automacie są po angielsku.
+Bad Reflex działa w zgodnej aplikacji hosta korzystającej z Cabinet API v1. Eksport obejmuje rozdział 1 oraz osobny segment dla rozdziałów 2 i 3. [Instrukcja eksportu i integracji](../../CONTRIBUTING.md#export-the-arcade-cabinet)
 
 <a name="contribute"></a>
 
@@ -112,4 +118,4 @@ Dodaj Czapli z czarnego szkła wyraźniejsze ostrzeżenie przed pierwszą falą.
 
 [Wypróbuj pierwszą grywalną zmianę](../../CONTRIBUTING.md#one-small-change) · [Przeczytaj poradnik dla współtwórców](../../CONTRIBUTING.md)
 
-Autorzy Bad Reflex to **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Twórcy](../../NOTICE.md)
+Autorzy Bad Reflex to **DefyGravityFPV / Variable Gravity**. [Free Distribution License 1.0](../../LICENSE) · [Twórcy](../../NOTICE.md) · [Więcej gier](https://github.com/DefyGravityFPV/game-portfolio)
